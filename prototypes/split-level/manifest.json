@@ -1,0 +1,88 @@
+{
+  "status": "offline geometry only",
+  "span_m": 24,
+  "deck_width_m": 4.2,
+  "min_guard_clearance_m": 3.74,
+  "ports_m": [
+    [
+      -12,
+      0,
+      6.4
+    ],
+    [
+      12,
+      0,
+      7.4
+    ]
+  ],
+  "landings_m": [
+    2,
+    2
+  ],
+  "ramp_run_m": 20,
+  "rise_m": 1,
+  "slope_pct": 5,
+  "lowest_soffit_z_m": 5.84,
+  "lods": [
+    {
+      "file": "NA_SplitLevel_24m.fbx",
+      "triangles": 356,
+      "bounds_m": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -2.1,
+          2.1
+        ],
+        [
+          5.84,
+          8.56
+        ]
+      ],
+      "top_and_bottom_raycast_stations": 11,
+      "sha256": "33021feab6ae659cd3c74f8c6f9688037d4bf41bcd4091d5c4ba86f5cd740d83"
+    },
+    {
+      "file": "NA_SplitLevel_24m_LOD1.fbx",
+      "triangles": 260,
+      "bounds_m": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -2.1,
+          2.1
+        ],
+        [
+          5.84,
+          8.56
+        ]
+      ],
+      "top_and_bottom_raycast_stations": 11,
+      "sha256": "3bcd8a9fd34abaf97fd5b2b156c6b9a98e110a1e10d50487a2cb277c42c75110"
+    },
+    {
+      "file": "NA_SplitLevel_24m_LOD2.fbx",
+      "triangles": 156,
+      "bounds_m": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -2.1,
+          2.1
+        ],
+        [
+          5.84,
+          8.56
+        ]
+      ],
+      "top_and_bottom_raycast_stations": 11,
+      "sha256": "ba5a33cee9a3f74b196d373defbddbcf6aba6af76cbba28be8d876cdbf4de7db"
+    }
+  ]
+}
