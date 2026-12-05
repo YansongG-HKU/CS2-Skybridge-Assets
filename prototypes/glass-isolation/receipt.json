@@ -1,0 +1,40 @@
+{
+  "inputs_sha256": [
+    "6d70a42ce5ce7937e96767d7a63581d6cd6820a8327376c409151ccaee76d21a",
+    "8214c9a7979a5cef916075a1430bcb96eb3de6a8b29e663085a94c00c68574bb",
+    "8c469404a157eebfda53a3bdf3a8a3f7c3e05a8319c45b3b9b1882bcfc008906"
+  ],
+  "scope": "Independent offline Blender FBX readback; no CS2 acceptance",
+  "parts": [
+    {
+      "name": "NA_GlassGallery_24m",
+      "triangles": 288,
+      "sha256": "654226dfc86210d2a465f84993cf9a0e3e780962bdcd508f5792bf4668693643",
+      "materials": 0
+    },
+    {
+      "name": "NA_GlassGallery_24m_Gls",
+      "triangles": 24,
+      "sha256": "6116b5d892637906a06b235cd0c4bc24d5bed3f95518a069bfe1c176346b4c26",
+      "materials": 0
+    },
+    {
+      "name": "NA_GlassGallery_24m_LOD1",
+      "triangles": 192,
+      "sha256": "57b7c13b514929b954f0f72bbce9071fecedcb79629512d6c8c504c203b65c2b",
+      "materials": 0
+    },
+    {
+      "name": "NA_GlassGallery_24m_LOD1_Gls",
+      "triangles": 24,
+      "sha256": "6cdaee00fc40f28f67ec09b4f9ba679c05a02a4bd97405f3d3ce3c81242a28b7",
+      "materials": 0
+    },
+    {
+      "name": "NA_GlassGallery_24m_LOD2",
+      "triangles": 144,
+      "sha256": "8c469404a157eebfda53a3bdf3a8a3f7c3e05a8319c45b3b9b1882bcfc008906",
+      "role": "byte-identical opaque far control; not a dedicated far glass candidate"
+    }
+  ]
+}
