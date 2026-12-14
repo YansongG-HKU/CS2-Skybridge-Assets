@@ -1,0 +1,7 @@
+# Open Canopy 16 m and High Truss 32 m: model material alternatives
+
+These small, original texture sets sit separately from the pinned FBX and previous 256 px base-only candidates. They are not an Editor import package. To reproduce the offline readback, use each set beside a temporary copy of its own three pinned FBX from `open-canopy-material-candidate` or `high-truss-material-candidate`; keep the originals untouched.
+
+All maps are 512×512. The existing BaseColor is enlarged by an exact 2× nearest-neighbor transform, not newly resolved detail. The flat tangent normal preserves the modeled profiles without turning base-color marks into large raised ribs. The linear MaskMap packs R metallic, G coat (0), B unused (0), and A inverse roughness/gloss, consistent with the [Combiner author's building workflow](https://github.com/Macwelshman/CS2-Combiner#packing). Do not treat this alpha as transparency. Canopy and truss intentionally use different zones and values. No optional ControlMask or Emissive behavior is asserted.
+
+See `map-receipt.json`: raw PNG channels, hashes, the alpha-zero fixture and Blender readback are verified. Original FBX geometry, UV and bytes are unchanged. Blender resolved the adjacent BaseColor on all six meshes; it loaded Normal and MaskMap manually. Correct CS2 naming/provider, far LOD texture binding and runtime behavior remain pending until the user authorizes the next phase. No Editor, gameplay or release validation.
