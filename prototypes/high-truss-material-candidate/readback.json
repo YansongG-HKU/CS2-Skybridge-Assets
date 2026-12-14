@@ -1,0 +1,55 @@
+{
+  "role": {
+    "0": "warm-gray concrete deck",
+    "1": "deep teal painted structural steel",
+    "2": "pale zinc roof",
+    "3": "bronze-gray end plates"
+  },
+  "base_color": {
+    "NA_HighTruss_32m_BaseColor.png": "422b26e3a822348a5c322db0efe9ea195ba5e3c78d48620359ce668274d7fb9a"
+  },
+  "fbx": [
+    {
+      "file": "NA_HighTruss_32m.fbx",
+      "sha256": "6863ba17729c7f6d206c4981f72f36987cc5d0ba9499e8cfa83ce9c870151fe5",
+      "triangles": 456,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "1": 408,
+        "2": 12
+      },
+      "max_world_coordinate_abs_delta_m": 2.86102294921875e-06,
+      "max_corner_normal_unit_vector_delta": 1.1920940323756476e-07,
+      "source_sha256": "a477bdbde50cc28387eb9bbd87cc8fc876a7f69e1022bfced6f3066afa721a3c"
+    },
+    {
+      "file": "NA_HighTruss_32m_LOD1.fbx",
+      "sha256": "f09e3357c2f6e9443b137f385e3038b6fe471e9bc3a0268be9231ed35ad7ddd6",
+      "triangles": 192,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "1": 144,
+        "2": 12
+      },
+      "max_world_coordinate_abs_delta_m": 2.86102294921875e-06,
+      "max_corner_normal_unit_vector_delta": 1.1920940323756476e-07,
+      "source_sha256": "cc4a745f5b577ed95423a9b69e2bc124032caa134df348ab959d809fc4b25675"
+    },
+    {
+      "file": "NA_HighTruss_32m_LOD2.fbx",
+      "sha256": "182254ad3335e1e565c6c12ccd6b69d2c072cd186417dab67a77ce5ef530c593",
+      "triangles": 144,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "1": 96,
+        "2": 12
+      },
+      "max_world_coordinate_abs_delta_m": 2.86102294921875e-06,
+      "max_corner_normal_unit_vector_delta": 1.1920940323756476e-07,
+      "source_sha256": "850cff4a64a6fa45e5912c0805555ce5433a0b4fabba39f9b99be8ee9e166505"
+    }
+  ]
+}
