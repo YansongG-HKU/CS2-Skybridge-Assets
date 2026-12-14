@@ -1,0 +1,5 @@
+# Four skybridges, model-tier appearance comparison
+
+[Open the contact sheet](bridge-lod-comparison.jpg): 16 m open canopy, 32 m high truss, 24 m split level, and 24 m glass gallery. Each row shows main, LOD1, and LOD2 with matching camera directions and lighting layout. Individual framing fits each model. The preview binds the adjacent candidate BaseColor, Non-Color Normal, and main-named MaskMap (R metallic and inverse alpha roughness) explicitly in Blender. A simple illustrative glass shader is applied to the pinned separate glass geometry at each tier; it is not the game shader. The studio plane and lighting are not asset content.
+
+This verifies offline material appearance only. It does not create or update game prefabs, certify transparency/navigable path connections, run the CS2 Editor or game, or publish a mod. Use the separate branch for the split-level materials ([draft #5](https://github.com/YansongG-HKU/CS2-Skybridge-Assets/pull/5)); this draft includes the visual evidence only and does not merge #5.
