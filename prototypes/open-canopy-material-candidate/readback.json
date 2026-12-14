@@ -1,0 +1,46 @@
+{
+  "role": {
+    "0": "deck concrete",
+    "1": "ribbed zinc roof",
+    "2": "rail and uprights",
+    "3": "end connectors"
+  },
+  "base_color": {
+    "NA_OpenCanopy_16m_BaseColor.png": "7fb5788f8ab9add03b82b57f1532b14bba308b84c6275ef184b8b34154ab482c"
+  },
+  "fbx": [
+    {
+      "file": "NA_OpenCanopy_16m.fbx",
+      "sha256": "633d6987325045966934141153686b723fade26afbf4451b775457ab6a7e85da",
+      "triangles": 324,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "2": 264,
+        "1": 24
+      }
+    },
+    {
+      "file": "NA_OpenCanopy_16m_LOD1.fbx",
+      "sha256": "c1ab2cbe92bc2c488730886a8860965a221e372e0c0771aef61d063c86d27ec4",
+      "triangles": 228,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "2": 168,
+        "1": 24
+      }
+    },
+    {
+      "file": "NA_OpenCanopy_16m_LOD2.fbx",
+      "sha256": "571e4071138fe8ff68782cfee6c41e1821a62a890c50ecec9fb01de70b054533",
+      "triangles": 156,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "3": 24,
+        "2": 96,
+        "1": 24
+      }
+    }
+  ]
+}
