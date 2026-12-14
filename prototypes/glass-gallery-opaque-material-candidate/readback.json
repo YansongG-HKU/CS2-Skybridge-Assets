@@ -1,0 +1,54 @@
+{
+  "role": {
+    "0": "pale limestone-colored deck",
+    "1": "satin slate roof",
+    "2": "muted bronze frames and underside brackets",
+    "3": "dark bronze handrails (near/mid only)"
+  },
+  "base_color": {
+    "NA_GlassGallery_24m_BaseColor.png": "00ac17991bd18feb033c100ab92a85aff5e70dfe6b21c6126f12b1626a2374b4"
+  },
+  "fbx": [
+    {
+      "file": "NA_GlassGallery_24m.fbx",
+      "sha256": "aeeccfbb2cf0c97e6f838e106239a36356c5a7fd599af6af8c182fd27cce4bdd",
+      "triangles": 288,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "2": 240,
+        "3": 24,
+        "1": 12
+      },
+      "max_world_coordinate_abs_delta_m": 0.0,
+      "max_corner_normal_unit_vector_delta": 0.0,
+      "source_sha256": "6354d3197f28a961266b4ea4ea1da91d61b81b725ae6df698a07dbb5a1f9b694"
+    },
+    {
+      "file": "NA_GlassGallery_24m_LOD1.fbx",
+      "sha256": "e10253d1992ff18901e6f0445e415228f1c2f7da3147f137492e3476403e3afc",
+      "triangles": 192,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "2": 144,
+        "3": 24,
+        "1": 12
+      },
+      "max_world_coordinate_abs_delta_m": 0.0,
+      "max_corner_normal_unit_vector_delta": 0.0,
+      "source_sha256": "a3d58ae425be1dc1daca4cafcc708e7d74c0ac22280849b237ca52e0880ada04"
+    },
+    {
+      "file": "NA_GlassGallery_24m_LOD2.fbx",
+      "sha256": "3575acf252fc4ed20a5d6e1baa10eaf9187642f727d021c8f03d5dd41578a9e7",
+      "triangles": 120,
+      "atlas_faces_by_role": {
+        "0": 12,
+        "2": 96,
+        "1": 12
+      },
+      "max_world_coordinate_abs_delta_m": 0.0,
+      "max_corner_normal_unit_vector_delta": 0.0,
+      "source_sha256": "1ce18323ba6bedbdba42f138889e6fad5bc313a06b68fe6892de2a44f5e6c6d1"
+    }
+  ]
+}
