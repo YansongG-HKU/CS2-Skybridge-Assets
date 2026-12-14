@@ -1,0 +1,65 @@
+{
+  "role": {
+    "0": "stone-gray walking surface",
+    "1": "warm sand-toned concrete deck sides and underside",
+    "2": "charcoal painted rails",
+    "3": "muted amber coated posts"
+  },
+  "base_color": {
+    "NA_SplitLevel_24m_BaseColor.png": "993ab0c464f29ca692429ce19af643ba135cb50ff63f2449cdc0b4fed0daf870"
+  },
+  "fbx": [
+    {
+      "file": "NA_SplitLevel_24m.fbx",
+      "sha256": "fac97a4076eedb3d6bca1446a76e5eb02bbb363208b5f8ea4f39c3a2c33a5738",
+      "triangles": 356,
+      "atlas_faces_by_role": {
+        "1": 22,
+        "0": 6,
+        "2": 112,
+        "3": 216
+      },
+      "max_world_coordinate_abs_delta_m": 1.0728836059570312e-06,
+      "max_corner_normal_unit_vector_delta": 1.1920930376163512e-07,
+      "source_sha256": "33021feab6ae659cd3c74f8c6f9688037d4bf41bcd4091d5c4ba86f5cd740d83",
+      "degenerate_uv_triangles": 0,
+      "smallest_uv_area": 7.473827352555418e-07
+    },
+    {
+      "file": "NA_SplitLevel_24m_LOD1.fbx",
+      "sha256": "668a0459ab69c6a9a4a3373dc41f03e6caeefc1d6ac09b5ae040a0e9229881fa",
+      "triangles": 260,
+      "atlas_faces_by_role": {
+        "1": 22,
+        "0": 6,
+        "2": 112,
+        "3": 120
+      },
+      "max_world_coordinate_abs_delta_m": 1.0728836059570312e-06,
+      "max_corner_normal_unit_vector_delta": 1.1920930376163512e-07,
+      "source_sha256": "3bcd8a9fd34abaf97fd5b2b156c6b9a98e110a1e10d50487a2cb277c42c75110",
+      "degenerate_uv_triangles": 0,
+      "smallest_uv_area": 7.473827352555418e-07
+    },
+    {
+      "file": "NA_SplitLevel_24m_LOD2.fbx",
+      "sha256": "72fc0725b645f63f65c0821d4f41f4ee199174d23b4e821b9577a8f62c7c400f",
+      "triangles": 156,
+      "atlas_faces_by_role": {
+        "1": 22,
+        "0": 6,
+        "2": 56,
+        "3": 72
+      },
+      "max_world_coordinate_abs_delta_m": 9.5367431640625e-07,
+      "max_corner_normal_unit_vector_delta": 1.1920930376163512e-07,
+      "source_sha256": "ba5a33cee9a3f74b196d373defbddbcf6aba6af76cbba28be8d876cdbf4de7db",
+      "degenerate_uv_triangles": 0,
+      "smallest_uv_area": 2.1682042827819714e-06
+    }
+  ],
+  "data_maps": {
+    "Normal": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+    "MaskMap": "d2c9895d858bc45521aed9fcda9822b7dd75be2c4ac3ddd9707a414cd2984933"
+  }
+}
