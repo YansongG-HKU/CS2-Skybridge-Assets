@@ -1,0 +1,5 @@
+# Open Canopy 16 m — remove competing bridge-end faces
+
+A black band at the end persisted after relighting. Blender probes found that the trim collars and main slab shared their end planes at X=±8 m and their top plane at Z=5.60 m. The candidate recesses the collar ends by 8 mm and their tops by 4 mm, leaving the original 16 m slab, walking plane, rail detail, and weather joint intact. In each tier, 50 probes at the two ends now consistently hit the slab; the [matched Blender comparison](./open-canopy-end-collar.jpg) shows the formerly black strip reading as the slab surface.
+
+Rechecked the three meshes as a set: 348/252/204 triangles, unchanged per-face UVs, zero degenerate geometry and zero collapsed UV triangles at the tested thresholds. All 427 walking-strip probes per tier and 16 roof/support seam probes per tier passed. Maps retain the same bytes. The worst silhouette overlap versus main was 92.24% mid and 89.24% far over 16 directions; the main visible simplification is reduced post cadence. This passes the offline modeling check for the 16 m candidate; actual CS2 Editor and game testing are still pending for later, and no asset files were published.
