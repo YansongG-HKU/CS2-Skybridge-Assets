@@ -1,0 +1,3 @@
+# Open Canopy 16 m: base-color and UV model candidate
+
+Standalone model-stage sample, separate from the untextured geometry. A procedurally drawn four-zone 256 px atlas separates the concrete deck, ribbed zinc roof, dark railing/uprights and end connectors. Each oriented world-space triangle remained unchanged after export and reimport in Blender 4.3.2. The three tiers are 324/228/156 triangles; all faces remain in their assigned tile with a guard band. All three FBX reference the one PNG by basename; no local absolute texture paths. See `readback.json` for hashes and per-tile counts. This is base color and UV only; dedicated mask/normal work and any game-side rendering or path tests are not covered. Do not publish as a finished asset.

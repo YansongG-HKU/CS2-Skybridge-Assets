@@ -1,0 +1,109 @@
+{
+  "scope": "offline model texture translation, not Editor binding or a game package",
+  "independent_LOD2_or_settings": "not selected; preserve input FBX to check separately in later Editor phase",
+  "packed_channel_fixture": "4/4 decoded exact, including red 19 with alpha 0",
+  "assets": {
+    "NA_OpenCanopy_16m": {
+      "source_geometry": [
+        "633d6987325045966934141153686b723fade26afbf4451b775457ab6a7e85da",
+        "c1ab2cbe92bc2c488730886a8860965a221e372e0c0771aef61d063c86d27ec4",
+        "571e4071138fe8ff68782cfee6c41e1821a62a890c50ecec9fb01de70b054533"
+      ],
+      "source_color_sha256": "7fb5788f8ab9add03b82b57f1532b14bba308b84c6275ef184b8b34154ab482c",
+      "roles": {
+        "0": "deck concrete",
+        "1": "ribbed zinc roof",
+        "2": "rail and uprights",
+        "3": "end connectors"
+      },
+      "native_RGBA8_zone_pixels": {
+        "0": [
+          0,
+          0,
+          0,
+          53
+        ],
+        "1": [
+          194,
+          0,
+          0,
+          121
+        ],
+        "2": [
+          145,
+          0,
+          0,
+          102
+        ],
+        "3": [
+          80,
+          0,
+          0,
+          85
+        ]
+      },
+      "texture_sha256": {
+        "BaseColor": "b3579b8d1817d0dc55cfd955888d7d3b9aeb6661c0c15fbbee36bc383fb3d1ef",
+        "Normal": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+        "MaskMap": "1bd3852e88e3e122608bde0f313a49ff23f774f958f457b21bca8e24330f2bb6"
+      },
+      "texture_resolution": [
+        512,
+        512
+      ],
+      "raw_full_image_channel_roundtrip": true,
+      "blender_reopen": "all 3 unchanged FBX files resolved adjacent 512 BaseColor; Normal and MaskMap could be loaded manually as data. No automatic binding claimed for data maps."
+    },
+    "NA_HighTruss_32m": {
+      "source_geometry": [
+        "6863ba17729c7f6d206c4981f72f36987cc5d0ba9499e8cfa83ce9c870151fe5",
+        "f09e3357c2f6e9443b137f385e3038b6fe471e9bc3a0268be9231ed35ad7ddd6",
+        "182254ad3335e1e565c6c12ccd6b69d2c072cd186417dab67a77ce5ef530c593"
+      ],
+      "source_color_sha256": "422b26e3a822348a5c322db0efe9ea195ba5e3c78d48620359ce668274d7fb9a",
+      "roles": {
+        "0": "warm-gray concrete deck",
+        "1": "deep teal painted structural steel",
+        "2": "pale zinc roof",
+        "3": "bronze-gray end plates"
+      },
+      "native_RGBA8_zone_pixels": {
+        "0": [
+          0,
+          0,
+          0,
+          63
+        ],
+        "1": [
+          21,
+          0,
+          0,
+          98
+        ],
+        "2": [
+          192,
+          0,
+          0,
+          112
+        ],
+        "3": [
+          74,
+          0,
+          0,
+          81
+        ]
+      },
+      "texture_sha256": {
+        "BaseColor": "a4937c2f23a5130c149b371b6a8b0e9e368de1b8fb11cb508064b2fead89d467",
+        "Normal": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+        "MaskMap": "3a20b650caa639f8892ed4c36b4300713af4b61fa7f1d740d0311d17ceb19574"
+      },
+      "texture_resolution": [
+        512,
+        512
+      ],
+      "raw_full_image_channel_roundtrip": true,
+      "blender_reopen": "all 3 unchanged FBX files resolved adjacent 512 BaseColor; Normal and MaskMap could be loaded manually as data. No automatic binding claimed for data maps."
+    }
+  }
+}

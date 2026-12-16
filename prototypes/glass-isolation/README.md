@@ -5,3 +5,5 @@
 这是几何试件，不包含正式 PBR、可放置预制件、游戏路径或碰撞。首轮 Editor 比较时，把桥身和 `_Gls` 放在独立目录，另建一份同桥身、无 `_Gls` 的对照。先由空白场景中的已知可放置对象验证基线。固定机位和高对比度室内参照物，从两侧分别看玻璃、检查日夜和近中远过渡；记录游戏版本、模板、导入日志、重开后的显示。双向寻路和桥下净空继续在 #2 单独验收。Herald Towers 只作外观对照，不是源文件或依赖。
 
 重建：`blender -b -t 2 --python-exit-code 17 --python tools/build_glass_isolation.py -- prototypes/offline out/glass-isolation/export`。原始输入和试件的 SHA-256 见 receipt.json。
+
+[验收步骤、取证模板与只读校验命令](../../docs/glass-editor-gate.md)。
