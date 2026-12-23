@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_DoubleDeck_24m_LOD1_BaseColor.png": "NA_DoubleDeck_24m_BaseColor.png",
+    "NA_DoubleDeck_24m_LOD1_Normal.png": "NA_DoubleDeck_24m_Normal.png",
+    "NA_DoubleDeck_24m_LOD1_MaskMap.png": "NA_DoubleDeck_24m_MaskMap.png",
+    "NA_DoubleDeck_24m_LOD1_ControlMask.png": "NA_DoubleDeck_24m_ControlMask.png",
+    "NA_DoubleDeck_24m_LOD1_Emissive.png": "NA_DoubleDeck_24m_Emissive.png"
+  }
+}

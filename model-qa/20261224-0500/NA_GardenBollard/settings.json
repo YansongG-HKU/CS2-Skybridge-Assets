@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_GardenBollard_LOD1_BaseColor.png": "NA_GardenBollard_BaseColor.png",
+    "NA_GardenBollard_LOD1_Normal.png": "NA_GardenBollard_Normal.png",
+    "NA_GardenBollard_LOD1_MaskMap.png": "NA_GardenBollard_MaskMap.png",
+    "NA_GardenBollard_LOD1_ControlMask.png": "NA_GardenBollard_ControlMask.png",
+    "NA_GardenBollard_LOD1_Emissive.png": "NA_GardenBollard_Emissive.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_GardenCanopyLamp_LOD1_BaseColor.png": "NA_GardenCanopyLamp_BaseColor.png",
+    "NA_GardenCanopyLamp_LOD1_Normal.png": "NA_GardenCanopyLamp_Normal.png",
+    "NA_GardenCanopyLamp_LOD1_MaskMap.png": "NA_GardenCanopyLamp_MaskMap.png",
+    "NA_GardenCanopyLamp_LOD1_ControlMask.png": "NA_GardenCanopyLamp_ControlMask.png",
+    "NA_GardenCanopyLamp_LOD1_Emissive.png": "NA_GardenCanopyLamp_Emissive.png"
+  }
+}

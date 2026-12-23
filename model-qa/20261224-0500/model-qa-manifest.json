@@ -2,6 +2,8 @@
   "families": [
     "NA_OpenCanopy_16m",
     "NA_HighTruss_32m",
+    "NA_DoubleDeck_24m",
+    "NA_GardenLink_24m",
     "NA_SkybridgeFoldedRamp_14m",
     "SkybridgeL12x10_CornerJunction",
     "SkybridgeT24x10_CornerJunction",
@@ -202,6 +204,678 @@
     "NA_HighTruss_32m/settings.json": {
       "sha": "55aa0976ccc3f3dccc9bc10024524a905263a883",
       "size": 618
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp.fbx": {
+      "sha": "f4d930c37ca0131f405fa49b62ffd39bbf4c66a0",
+      "size": 22572
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_BaseColor.png": {
+      "sha": "ed245148e36f03a378a9d16d7ebc6d05d7d8b457",
+      "size": 494014
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD1.fbx": {
+      "sha": "9976abcbae43537e07edfccc98e4e00f0807d8d4",
+      "size": 22588
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2.fbx": {
+      "sha": "bc6afd04e5283e8e58465a2f10254c019216614b",
+      "size": 22684
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2_BaseColor.png": {
+      "sha": "ccbdc77ef7a91bce70edf30552bdf17c1d253ace",
+      "size": 94416
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2_MaskMap.png": {
+      "sha": "7b785169b69ddcd7cfc25417b3da34bb867c5401",
+      "size": 1851
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2_Normal.png": {
+      "sha": "027d3411b3297d107fb8a15e504429bd7a1d81a6",
+      "size": 305484
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_MaskMap.png": {
+      "sha": "d28c45284325d0c41136646b7489a152a1a4b4dc",
+      "size": 5734
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_Normal.png": {
+      "sha": "35b278c375c8f3c37907fd07083b57807cca1b28",
+      "size": 1457925
+    },
+    "NA_DoubleDeckLowerLamp/settings.json": {
+      "sha": "be1f9bca1195ae9d8d8824e112ac3f3d686a470f",
+      "size": 464
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp.fbx": {
+      "sha": "cfa7dea0d2ffb2f829ddd92a89dc08cd2d27aaa8",
+      "size": 22556
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_BaseColor.png": {
+      "sha": "ed245148e36f03a378a9d16d7ebc6d05d7d8b457",
+      "size": 494014
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD1.fbx": {
+      "sha": "5a8447f4cc48f963f6998b0931a0c65b289eb4cc",
+      "size": 22572
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2.fbx": {
+      "sha": "5c10986099b9bbaf51051a45a149a75cc78428a7",
+      "size": 22684
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2_BaseColor.png": {
+      "sha": "ccbdc77ef7a91bce70edf30552bdf17c1d253ace",
+      "size": 94416
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2_MaskMap.png": {
+      "sha": "7b785169b69ddcd7cfc25417b3da34bb867c5401",
+      "size": 1851
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2_Normal.png": {
+      "sha": "027d3411b3297d107fb8a15e504429bd7a1d81a6",
+      "size": 305484
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_MaskMap.png": {
+      "sha": "d28c45284325d0c41136646b7489a152a1a4b4dc",
+      "size": 5734
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_Normal.png": {
+      "sha": "35b278c375c8f3c37907fd07083b57807cca1b28",
+      "size": 1457925
+    },
+    "NA_DoubleDeckUpperLamp/settings.json": {
+      "sha": "947d97e100c66fb6054f849fa45414d5038486fd",
+      "size": 464
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m.fbx": {
+      "sha": "d10834a2b6365c5dd7ab0ee613104cc08a804952",
+      "size": 64396
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_BaseColor.png": {
+      "sha": "ed245148e36f03a378a9d16d7ebc6d05d7d8b457",
+      "size": 494014
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD1.fbx": {
+      "sha": "f70d04e270180ddcf6a20dfe0094330696c5ba6e",
+      "size": 54124
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2.fbx": {
+      "sha": "d5bafb0df4741ed7f61f2318ec694ded27613db1",
+      "size": 48300
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_BaseColor.png": {
+      "sha": "ccbdc77ef7a91bce70edf30552bdf17c1d253ace",
+      "size": 94416
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_MaskMap.png": {
+      "sha": "7b785169b69ddcd7cfc25417b3da34bb867c5401",
+      "size": 1851
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_Normal.png": {
+      "sha": "027d3411b3297d107fb8a15e504429bd7a1d81a6",
+      "size": 305484
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_MaskMap.png": {
+      "sha": "d28c45284325d0c41136646b7489a152a1a4b4dc",
+      "size": 5734
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_Normal.png": {
+      "sha": "35b278c375c8f3c37907fd07083b57807cca1b28",
+      "size": 1457925
+    },
+    "NA_DoubleDeck_24m/settings.json": {
+      "sha": "6b676caf6ee10af1ec3f1674717184c75e63a8ae",
+      "size": 414
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m.fbx": {
+      "sha": "eda21e75d7c6cc38cf35971d910f06cd960dd936",
+      "size": 57004
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD1.fbx": {
+      "sha": "6fca59f5eeb8a0a52b138eab47393703d6af36c9",
+      "size": 49020
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2.fbx": {
+      "sha": "e43023b1a2c549e36ba10d09c7610c0a918a8fb7",
+      "size": 44844
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/settings.json": {
+      "sha": "5537ffebf5de6c72ccb78be75d0034fa3faac1a8",
+      "size": 414
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01.fbx": {
+      "sha": "bf9329724df612b09bca365e451905b8b714c731",
+      "size": 49260
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD1.fbx": {
+      "sha": "2f5e65e25cb2308334ab3b55e72a42846067186f",
+      "size": 26764
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2.fbx": {
+      "sha": "e0a34e43ac63556cfa375aa11a9cfdab3159dcaa",
+      "size": 23980
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/settings.json": {
+      "sha": "8e9ac06a16b79eb9994f9490220fb486320d3798",
+      "size": 444
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02.fbx": {
+      "sha": "6d53e610545033d057fbcf4b7ab92675b54520dd",
+      "size": 49292
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD1.fbx": {
+      "sha": "6adc346f57a9461aeef51b4f976886ab03713472",
+      "size": 26796
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2.fbx": {
+      "sha": "840d641bc80339b238637aece08a820a5ce7a1d3",
+      "size": 23980
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/settings.json": {
+      "sha": "03367e7853e601cf82151ae5cc5c4583afcfa1ee",
+      "size": 444
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03.fbx": {
+      "sha": "0acf84890cc6aef80b4d5d6773ec2a859d3e5fca",
+      "size": 49212
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD1.fbx": {
+      "sha": "4ac5996b4c6651a9213a2131c8884d83e9d43434",
+      "size": 26764
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2.fbx": {
+      "sha": "0670e05f055d1cf4ceab5a7c8997f93069d8fb6c",
+      "size": 23964
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/settings.json": {
+      "sha": "21595374b2a9b97535cf1bf701ab59c42b127121",
+      "size": 444
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04.fbx": {
+      "sha": "d97879437114627226159bb5ab0b06321d0ad5b8",
+      "size": 49228
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD1.fbx": {
+      "sha": "e578c5d75f6fb4a616820e02954d26f825f0d4b0",
+      "size": 26780
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2.fbx": {
+      "sha": "078572dc8698ff67dda31399d1f958575e525fa3",
+      "size": 23980
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/settings.json": {
+      "sha": "b8768dc9a0255b5640951c068cc6def0d9c4167a",
+      "size": 444
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05.fbx": {
+      "sha": "b43e6f7e22f8a625a2e871cf1dab19622c3e8f43",
+      "size": 49244
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD1.fbx": {
+      "sha": "63177e65f9866b6b3085b1bb14dae274005fa002",
+      "size": 26748
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2.fbx": {
+      "sha": "055ec5133878c09eacc58d77eeb2358e6414dea9",
+      "size": 23980
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/settings.json": {
+      "sha": "5c667748e45bad9533b647fa905e7367c12a2e6e",
+      "size": 444
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06.fbx": {
+      "sha": "e665d940fbbd2a29e0c62764430319a40825064f",
+      "size": 49148
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD1.fbx": {
+      "sha": "e77a2e0517d78649564f0ac39734b792117e80f0",
+      "size": 26764
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2.fbx": {
+      "sha": "2ef03cc87418acb8cbcabd5fe0c09878ee22be00",
+      "size": 23980
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/settings.json": {
+      "sha": "4bfc312163ebedbecf100c2f50dfffb8c4b8b76b",
+      "size": 444
+    },
+    "NA_GardenBollard/NA_GardenBollard.fbx": {
+      "sha": "0a5f1674e7b671a2b526922f52fdac82c9283af7",
+      "size": 22412
+    },
+    "NA_GardenBollard/NA_GardenBollard_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "NA_GardenBollard/NA_GardenBollard_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "NA_GardenBollard/NA_GardenBollard_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD1.fbx": {
+      "sha": "55f74000fddda4a0c05cc2d451535a37c2119056",
+      "size": 22428
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2.fbx": {
+      "sha": "84e7babae0f3756098e8805e5281cf7f40245340",
+      "size": 22524
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "NA_GardenBollard/NA_GardenBollard_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "NA_GardenBollard/NA_GardenBollard_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "NA_GardenBollard/settings.json": {
+      "sha": "c72ba5b98dbd618e97181b664b1a0b62f5c02099",
+      "size": 404
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp.fbx": {
+      "sha": "aba835f60beaf3b02980ef99bd20f602057352ca",
+      "size": 22348
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_BaseColor.png": {
+      "sha": "21add2a74b5ab473e39781a89a8b23c5237c9359",
+      "size": 526975
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_ControlMask.png": {
+      "sha": "8d1c5dcaa00c4051c6a0cebcad650d785cb1358e",
+      "size": 5690
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_Emissive.png": {
+      "sha": "686cc4f0e7a3a05d818af369e9692ac5d32ba07b",
+      "size": 5710
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD1.fbx": {
+      "sha": "3d8db616a90c8baa9ab8a932c3954721d04be646",
+      "size": 22364
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2.fbx": {
+      "sha": "ad159d110ec43bc19e647c83c81bcaaea3bd0256",
+      "size": 22460
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2_BaseColor.png": {
+      "sha": "c3cabb66b7fe577b55960beca728e057c976a735",
+      "size": 103484
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2_ControlMask.png": {
+      "sha": "77a66f65f5bb479877143e3f88254d81a3b27ca6",
+      "size": 1811
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2_Emissive.png": {
+      "sha": "6731c3072e3b5b7a2a4a44dab3110e341875f3ff",
+      "size": 1828
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2_MaskMap.png": {
+      "sha": "be406806684eceabe72371ea6e898b44addc15b4",
+      "size": 1850
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2_Normal.png": {
+      "sha": "5de98bdb32050abefa60ebbb8eafb97ef1b0e0d2",
+      "size": 321716
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_MaskMap.png": {
+      "sha": "fffb0e7465b161dbef6342ebddb9bfca318cf3ec",
+      "size": 5730
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_Normal.png": {
+      "sha": "2c5a6ef3301534778e4cdd9e98ef276da9476684",
+      "size": 1563852
+    },
+    "NA_GardenCanopyLamp/settings.json": {
+      "sha": "b78d2eadb20d55a6bc206cd677fc451a68f3cc71",
+      "size": 434
     },
     "NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp.fbx": {
       "sha": "d27822aaa024489121caedb345c14e84e0ecf70f",

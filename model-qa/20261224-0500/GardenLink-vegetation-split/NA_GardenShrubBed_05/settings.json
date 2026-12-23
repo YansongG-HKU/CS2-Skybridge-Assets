@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_GardenShrubBed_05_LOD1_BaseColor.png": "NA_GardenShrubBed_05_BaseColor.png",
+    "NA_GardenShrubBed_05_LOD1_Normal.png": "NA_GardenShrubBed_05_Normal.png",
+    "NA_GardenShrubBed_05_LOD1_MaskMap.png": "NA_GardenShrubBed_05_MaskMap.png",
+    "NA_GardenShrubBed_05_LOD1_ControlMask.png": "NA_GardenShrubBed_05_ControlMask.png",
+    "NA_GardenShrubBed_05_LOD1_Emissive.png": "NA_GardenShrubBed_05_Emissive.png"
+  }
+}

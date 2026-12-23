@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_DoubleDeckUpperLamp_LOD1_BaseColor.png": "NA_DoubleDeckUpperLamp_BaseColor.png",
+    "NA_DoubleDeckUpperLamp_LOD1_Normal.png": "NA_DoubleDeckUpperLamp_Normal.png",
+    "NA_DoubleDeckUpperLamp_LOD1_MaskMap.png": "NA_DoubleDeckUpperLamp_MaskMap.png",
+    "NA_DoubleDeckUpperLamp_LOD1_ControlMask.png": "NA_DoubleDeckUpperLamp_ControlMask.png",
+    "NA_DoubleDeckUpperLamp_LOD1_Emissive.png": "NA_DoubleDeckUpperLamp_Emissive.png"
+  }
+}

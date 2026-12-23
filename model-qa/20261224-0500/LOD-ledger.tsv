@@ -5,6 +5,12 @@ NA_OpenCanopy_16m	_LOD2	232	0	4	80	312	NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2.
 NA_HighTruss_32m	Main	1320	0	8	160	1480	NA_HighTruss_32m/NA_HighTruss_32m.fbx	NA_HighTrussLamp×8@20
 NA_HighTruss_32m	_LOD1	840	0	8	160	1000	NA_HighTruss_32m/NA_HighTruss_32m_LOD1.fbx	NA_HighTrussLamp×8@20
 NA_HighTruss_32m	_LOD2	648	0	8	160	808	NA_HighTruss_32m/NA_HighTruss_32m_LOD2.fbx	NA_HighTrussLamp×8@20
+NA_DoubleDeck_24m	Main	1692	0	12	288	1980	NA_DoubleDeck_24m/NA_DoubleDeck_24m.fbx	NA_DoubleDeckLowerLamp×8@24; NA_DoubleDeckUpperLamp×4@24
+NA_DoubleDeck_24m	_LOD1	1260	0	12	288	1548	NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD1.fbx	NA_DoubleDeckLowerLamp×8@24; NA_DoubleDeckUpperLamp×4@24
+NA_DoubleDeck_24m	_LOD2	1044	0	12	288	1332	NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2.fbx	NA_DoubleDeckLowerLamp×8@24; NA_DoubleDeckUpperLamp×4@24
+NA_GardenLink_24m	Main	1524	0	16	1680	3204	GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m.fbx	NA_GardenBollard×8@24; NA_GardenCanopyLamp×2@24; NA_GardenShrubBed_01×1@240; NA_GardenShrubBed_02×1@240; NA_GardenShrubBed_03×1@240; NA_GardenShrubBed_04×1@240; NA_GardenShrubBed_05×1@240; NA_GardenShrubBed_06×1@240
+NA_GardenLink_24m	_LOD1	1116	0	16	480	1596	GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD1.fbx	NA_GardenBollard×8@24; NA_GardenCanopyLamp×2@24; NA_GardenShrubBed_01×1@40; NA_GardenShrubBed_02×1@40; NA_GardenShrubBed_03×1@40; NA_GardenShrubBed_04×1@40; NA_GardenShrubBed_05×1@40; NA_GardenShrubBed_06×1@40
+NA_GardenLink_24m	_LOD2	948	0	16	360	1308	GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2.fbx	NA_GardenBollard×8@24; NA_GardenCanopyLamp×2@24; NA_GardenShrubBed_01×1@20; NA_GardenShrubBed_02×1@20; NA_GardenShrubBed_03×1@20; NA_GardenShrubBed_04×1@20; NA_GardenShrubBed_05×1@20; NA_GardenShrubBed_06×1@20
 NA_SkybridgeFoldedRamp_14m	Main	3132	0	6	288	3420	NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m.fbx	NA_FoldedRampPendantLamp×6@48
 NA_SkybridgeFoldedRamp_14m	_LOD1	1668	0	6	288	1956	NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD1.fbx	NA_FoldedRampPendantLamp×6@48
 NA_SkybridgeFoldedRamp_14m	_LOD2	648	0	6	288	936	NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2.fbx	NA_FoldedRampPendantLamp×6@48
@@ -25,4 +31,4 @@ NA_GlassGallery_24m	_LOD1	192	24	6	120	336	GlassGallery-native-Gls-exact-source/
 NA_GlassGallery_24m	_LOD2	192	24	6	120	336	GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2.fbx	NA_HighTrussLamp×6@20
 Skybridge20m_ServiceLouver	Main	1200	0	5	120	1320	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver.fbx	NA_ServiceLouverCeilingLamp×5@24
 Skybridge20m_ServiceLouver	_LOD1	948	0	5	120	1068	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD1.fbx	NA_ServiceLouverCeilingLamp×5@24
-Skybridge20m_ServiceLouver	_LOD2	660	0	5	120	780	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx	NA_ServiceLouverCeilingLamp×5@24
+Skybridge20m_ServiceLouver	_LOD2	660	0	5	120	780	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx	NA_ServiceLouverCeilingLamp×5@24
