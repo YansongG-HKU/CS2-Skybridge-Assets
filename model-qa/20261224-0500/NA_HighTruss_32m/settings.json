@@ -1,0 +1,12 @@
+{
+  "sharedAssets": {
+    "NA_HighTruss_32m_LOD1_BaseColor.png": "NA_HighTruss_32m_BaseColor.png",
+    "NA_HighTruss_32m_LOD1_Normal.png": "NA_HighTruss_32m_Normal.png",
+    "NA_HighTruss_32m_LOD1_MaskMap.png": "NA_HighTruss_32m_MaskMap.png",
+    "NA_HighTruss_32m_LOD1_Emissive.png": "NA_HighTruss_32m_Emissive.png",
+    "NA_HighTruss_32m_LOD2_BaseColor.png": "NA_HighTruss_32m_BaseColor.png",
+    "NA_HighTruss_32m_LOD2_Normal.png": "NA_HighTruss_32m_Normal.png",
+    "NA_HighTruss_32m_LOD2_MaskMap.png": "NA_HighTruss_32m_MaskMap.png",
+    "NA_HighTruss_32m_LOD2_Emissive.png": "NA_HighTruss_32m_Emissive.png"
+  }
+}

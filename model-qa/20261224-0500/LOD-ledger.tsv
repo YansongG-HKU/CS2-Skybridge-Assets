@@ -1,0 +1,16 @@
+family	tier	body_triangles	glazing_triangles	prop_count_instances	instance_triangles	assembly_triangles	body_file	prop_names_and_placement_counts
+NA_OpenCanopy_16m	Main	328	0	4	80	408	NA_OpenCanopy_16m/NA_OpenCanopy_16m.fbx	NA_OpenCanopyLamp×4@20
+NA_OpenCanopy_16m	_LOD1	232	0	4	80	312	NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD1.fbx	NA_OpenCanopyLamp×4@20
+NA_OpenCanopy_16m	_LOD2	232	0	4	80	312	NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2.fbx	NA_OpenCanopyLamp×4@20
+NA_HighTruss_32m	Main	1320	0	8	160	1480	NA_HighTruss_32m/NA_HighTruss_32m.fbx	NA_HighTrussLamp×8@20
+NA_HighTruss_32m	_LOD1	840	0	8	160	1000	NA_HighTruss_32m/NA_HighTruss_32m_LOD1.fbx	NA_HighTrussLamp×8@20
+NA_HighTruss_32m	_LOD2	648	0	8	160	808	NA_HighTruss_32m/NA_HighTruss_32m_LOD2.fbx	NA_HighTrussLamp×8@20
+SkybridgeL12x10_CornerJunction	Main	1580	0	5	100	1680	Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction.fbx	NA_HighTrussLamp×5@20
+SkybridgeL12x10_CornerJunction	_LOD1	788	0	5	100	888	Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD1.fbx	NA_HighTrussLamp×5@20
+SkybridgeL12x10_CornerJunction	_LOD2	536	0	5	100	636	Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD2.fbx	NA_HighTrussLamp×5@20
+SkybridgeT24x10_CornerJunction	Main	2276	0	8	160	2436	Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction.fbx	NA_HighTrussLamp×8@20
+SkybridgeT24x10_CornerJunction	_LOD1	1184	0	8	160	1344	Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD1.fbx	NA_HighTrussLamp×8@20
+SkybridgeT24x10_CornerJunction	_LOD2	824	0	8	160	984	Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD2.fbx	NA_HighTrussLamp×8@20
+Skybridge20m_ServiceLouver	Main	1200	0	5	120	1320	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver.fbx	NA_ServiceLouverCeilingLamp×5@24
+Skybridge20m_ServiceLouver	_LOD1	948	0	5	120	1068	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD1.fbx	NA_ServiceLouverCeilingLamp×5@24
+Skybridge20m_ServiceLouver	_LOD2	660	0	5	120	780	Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx	NA_ServiceLouverCeilingLamp×5@24

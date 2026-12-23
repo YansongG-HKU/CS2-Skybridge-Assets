@@ -1,0 +1,12 @@
+{
+  "sharedAssets": {
+    "NA_OpenCanopy_16m_LOD1_BaseColor.png": "NA_OpenCanopy_16m_BaseColor.png",
+    "NA_OpenCanopy_16m_LOD1_Normal.png": "NA_OpenCanopy_16m_Normal.png",
+    "NA_OpenCanopy_16m_LOD1_MaskMap.png": "NA_OpenCanopy_16m_MaskMap.png",
+    "NA_OpenCanopy_16m_LOD1_Emissive.png": "NA_OpenCanopy_16m_Emissive.png",
+    "NA_OpenCanopy_16m_LOD2_BaseColor.png": "NA_OpenCanopy_16m_BaseColor.png",
+    "NA_OpenCanopy_16m_LOD2_Normal.png": "NA_OpenCanopy_16m_Normal.png",
+    "NA_OpenCanopy_16m_LOD2_MaskMap.png": "NA_OpenCanopy_16m_MaskMap.png",
+    "NA_OpenCanopy_16m_LOD2_Emissive.png": "NA_OpenCanopy_16m_Emissive.png"
+  }
+}

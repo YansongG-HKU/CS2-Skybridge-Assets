@@ -1,0 +1,372 @@
+{
+  "families": [
+    "NA_OpenCanopy_16m",
+    "NA_HighTruss_32m",
+    "SkybridgeL12x10_CornerJunction",
+    "SkybridgeT24x10_CornerJunction",
+    "Skybridge20m_ServiceLouver"
+  ],
+  "files": {
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp.fbx": {
+      "sha": "66818cc974b20c7be14aad4568d71cf38753142f",
+      "size": 22796
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_BaseColor.png": {
+      "sha": "b099f5c935687b6a44d888ffc317e5f319b9b279",
+      "size": 22106
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD1.fbx": {
+      "sha": "7e0d1aed3e37f7ed748079aec85193ce3e07e3bc",
+      "size": 22812
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2.fbx": {
+      "sha": "873baf4765ca6fade6bf6813c13afe1f9844368d",
+      "size": 22924
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2_BaseColor.png": {
+      "sha": "b099f5c935687b6a44d888ffc317e5f319b9b279",
+      "size": 22106
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2_MaskMap.png": {
+      "sha": "9c2ccc9283a1869ae551c6962c9816520af49007",
+      "size": 2312
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_MaskMap.png": {
+      "sha": "9c2ccc9283a1869ae551c6962c9816520af49007",
+      "size": 2312
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_OpenCanopyLamp/settings.json": {
+      "sha": "4e9459a47b87392d49c0edcf724ff98708d9920a",
+      "size": 634
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m.fbx": {
+      "sha": "5a70771610b07db500b252b5683426f77678f16d",
+      "size": 35148
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_BaseColor.png": {
+      "sha": "b099f5c935687b6a44d888ffc317e5f319b9b279",
+      "size": 22106
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD1.fbx": {
+      "sha": "8413c4efbc36b8a0831a8df369da8d4b9334696f",
+      "size": 29820
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2.fbx": {
+      "sha": "64ef894902fd29a8a07f62e7edb7a5f6219acd1e",
+      "size": 31932
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_BaseColor.png": {
+      "sha": "b099f5c935687b6a44d888ffc317e5f319b9b279",
+      "size": 22106
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_MaskMap.png": {
+      "sha": "9c2ccc9283a1869ae551c6962c9816520af49007",
+      "size": 2312
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_MaskMap.png": {
+      "sha": "9c2ccc9283a1869ae551c6962c9816520af49007",
+      "size": 2312
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_OpenCanopy_16m/settings.json": {
+      "sha": "e639865347fdba103f3c8dd27bc85e52f2e2121a",
+      "size": 634
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp.fbx": {
+      "sha": "ce4cf8914e0ebd6b84231fbefe3c5e543deaa2ed",
+      "size": 22332
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_BaseColor.png": {
+      "sha": "940318c3fcb496cfda6e308fe0061377a5f203a2",
+      "size": 42978
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD1.fbx": {
+      "sha": "9546f992acfe371e486d169a63dbe4c0d51d5098",
+      "size": 22348
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2.fbx": {
+      "sha": "4c3505e3c0fefff4ad239ef45526bbb0f18182ab",
+      "size": 22444
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2_BaseColor.png": {
+      "sha": "940318c3fcb496cfda6e308fe0061377a5f203a2",
+      "size": 42978
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2_MaskMap.png": {
+      "sha": "86086db8ef42210c023dacd1622106302fdadbd6",
+      "size": 2311
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_MaskMap.png": {
+      "sha": "86086db8ef42210c023dacd1622106302fdadbd6",
+      "size": 2311
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_HighTrussLamp/settings.json": {
+      "sha": "d4d4a4f239f6a28eb08b7f29ff918041ca500495",
+      "size": 618
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m.fbx": {
+      "sha": "e986e6235d47b5cd39e6e1cd14a1d913d0022cc5",
+      "size": 56604
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_BaseColor.png": {
+      "sha": "940318c3fcb496cfda6e308fe0061377a5f203a2",
+      "size": 42978
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD1.fbx": {
+      "sha": "d2826cb126b83cb11d640c6f9b413c785c127012",
+      "size": 45964
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2.fbx": {
+      "sha": "b14acd0bd9e7c41fd86254123ee24dad776bf33e",
+      "size": 41660
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_BaseColor.png": {
+      "sha": "940318c3fcb496cfda6e308fe0061377a5f203a2",
+      "size": 42978
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_Emissive.png": {
+      "sha": "21f977cc7e23da24e1d08aed45f44d14be39f653",
+      "size": 2227
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_MaskMap.png": {
+      "sha": "86086db8ef42210c023dacd1622106302fdadbd6",
+      "size": 2311
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_MaskMap.png": {
+      "sha": "86086db8ef42210c023dacd1622106302fdadbd6",
+      "size": 2311
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_HighTruss_32m/settings.json": {
+      "sha": "55aa0976ccc3f3dccc9bc10024524a905263a883",
+      "size": 618
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction.fbx": {
+      "sha": "fbe513b47f303887a9067ddb114e46bb46029751",
+      "size": 54716
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_BaseColor.png": {
+      "sha": "226c6bc1b779535f30edd15b622fd456b4388d93",
+      "size": 58081
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_ControlMask.png": {
+      "sha": "dff9c95dd1865efe75779a64d3c12a88822c75e5",
+      "size": 1656
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_Emissive.png": {
+      "sha": "5220d0f9dbfa747cdb356761a73beb1b1f1c96bb",
+      "size": 842
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD1.fbx": {
+      "sha": "77af50715bf5a7f6dd5932cc8ae5127817b7066b",
+      "size": 40492
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD2.fbx": {
+      "sha": "5bf987ca474d65f84508fe109d2d97be081c92af",
+      "size": 34796
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_MaskMap.png": {
+      "sha": "44165379586d2ab5ba443639b15c766f91219fa0",
+      "size": 1685
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_Normal.png": {
+      "sha": "2c5995a9ece12f162a9975825753387686c61270",
+      "size": 1853
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction.fbx": {
+      "sha": "b9f8d3ba1448157d0219761eea37bf362f392ab1",
+      "size": 70284
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_BaseColor.png": {
+      "sha": "226c6bc1b779535f30edd15b622fd456b4388d93",
+      "size": 58081
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_ControlMask.png": {
+      "sha": "dff9c95dd1865efe75779a64d3c12a88822c75e5",
+      "size": 1656
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Emissive.png": {
+      "sha": "5220d0f9dbfa747cdb356761a73beb1b1f1c96bb",
+      "size": 842
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD1.fbx": {
+      "sha": "260c8ea4db33eac32b7f17322681f6db323eb0ec",
+      "size": 50172
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD2.fbx": {
+      "sha": "2d1f32ca5502b10355d34ce8b876f20427d552a6",
+      "size": 42140
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_MaskMap.png": {
+      "sha": "44165379586d2ab5ba443639b15c766f91219fa0",
+      "size": 1685
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Normal.png": {
+      "sha": "2c5995a9ece12f162a9975825753387686c61270",
+      "size": 1853
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp.fbx": {
+      "sha": "8095998e721dc65de1174eeb088987f62f1cb2ea",
+      "size": 22796
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_BaseColor.png": {
+      "sha": "95a64ceda213c1489d0145a46629b9434e3efc57",
+      "size": 144256
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_ControlMask.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Emissive.png": {
+      "sha": "d1d941e694dc858cf03422c63d8596f7d5f480a7",
+      "size": 2231
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD1.fbx": {
+      "sha": "3eab633de02fb46dfb4e8262c6f3876230907371",
+      "size": 22812
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2.fbx": {
+      "sha": "6fc8b25eae3d3251dcf36a2f7d6e78b520920f19",
+      "size": 22908
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_BaseColor.png": {
+      "sha": "95a64ceda213c1489d0145a46629b9434e3efc57",
+      "size": 144256
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_ControlMask.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_Emissive.png": {
+      "sha": "d1d941e694dc858cf03422c63d8596f7d5f480a7",
+      "size": 2231
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_MaskMap.png": {
+      "sha": "2d4c39d74e522fe6da969dda2aa625f6f4fb6fcb",
+      "size": 2267
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_MaskMap.png": {
+      "sha": "2d4c39d74e522fe6da969dda2aa625f6f4fb6fcb",
+      "size": 2267
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver.fbx": {
+      "sha": "d2ce13c43c7b1a3ca779c2ed9bfb9e4713840e83",
+      "size": 60876
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_BaseColor.png": {
+      "sha": "75a06ce9014f205f97baac2d89e0e5bfe7ecddb7",
+      "size": 149949
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_ControlMask.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_Emissive.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD1.fbx": {
+      "sha": "d715223bf43a402a785164256f926aa809654e3b",
+      "size": 53372
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx": {
+      "sha": "5578f471f762a516545242571c1bdc5964c8b41c",
+      "size": 45436
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_BaseColor.png": {
+      "sha": "75a06ce9014f205f97baac2d89e0e5bfe7ecddb7",
+      "size": 149949
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_ControlMask.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_Emissive.png": {
+      "sha": "5afc55cf77674197e1746c9508fb4974987e7941",
+      "size": 2198
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_MaskMap.png": {
+      "sha": "e7cf3c8fd44c67dce971e815555ea75321dc47ba",
+      "size": 2236
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_MaskMap.png": {
+      "sha": "e7cf3c8fd44c67dce971e815555ea75321dc47ba",
+      "size": 2236
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_Normal.png": {
+      "sha": "3686320655efd1dfd02bffab8393d1c099fef0b4",
+      "size": 1878
+    }
+  },
+  "scope": "Public model only, no Editor/game/runtime claim; actual FBX readback geometry/UV/normals unchanged after metadata sanitization."
+}

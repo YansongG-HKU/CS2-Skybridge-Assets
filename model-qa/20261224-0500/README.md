@@ -1,0 +1,3 @@
+# Skybridge model-only QA checkpoint — 2026-12-24
+
+This isolated branch contains 5 complete independently reopened FBX model families: NA_OpenCanopy_16m, NA_HighTruss_32m, SkybridgeL12x10_CornerJunction, SkybridgeT24x10_CornerJunction, Skybridge20m_ServiceLouver. Original designs and project-authored textures; conceptual pedestrian link precedents in Hong Kong and international examples, not third-party asset redistributions. All selected FBX retained original geometry, normals and UV while internal absolute texture filename strings were sanitized. Native glass/fixture bodies are models only, not Editor/game/lighting/pathfinding validated. This is not a release or game package. Remaining families are not represented as uploaded. Main unchanged.

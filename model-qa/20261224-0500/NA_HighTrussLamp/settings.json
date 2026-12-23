@@ -1,0 +1,12 @@
+{
+  "sharedAssets": {
+    "NA_HighTrussLamp_LOD1_BaseColor.png": "NA_HighTrussLamp_BaseColor.png",
+    "NA_HighTrussLamp_LOD1_Normal.png": "NA_HighTrussLamp_Normal.png",
+    "NA_HighTrussLamp_LOD1_MaskMap.png": "NA_HighTrussLamp_MaskMap.png",
+    "NA_HighTrussLamp_LOD1_Emissive.png": "NA_HighTrussLamp_Emissive.png",
+    "NA_HighTrussLamp_LOD2_BaseColor.png": "NA_HighTrussLamp_BaseColor.png",
+    "NA_HighTrussLamp_LOD2_Normal.png": "NA_HighTrussLamp_Normal.png",
+    "NA_HighTrussLamp_LOD2_MaskMap.png": "NA_HighTrussLamp_MaskMap.png",
+    "NA_HighTrussLamp_LOD2_Emissive.png": "NA_HighTrussLamp_Emissive.png"
+  }
+}

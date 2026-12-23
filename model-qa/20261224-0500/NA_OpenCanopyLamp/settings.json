@@ -1,0 +1,12 @@
+{
+  "sharedAssets": {
+    "NA_OpenCanopyLamp_LOD1_BaseColor.png": "NA_OpenCanopyLamp_BaseColor.png",
+    "NA_OpenCanopyLamp_LOD1_Normal.png": "NA_OpenCanopyLamp_Normal.png",
+    "NA_OpenCanopyLamp_LOD1_MaskMap.png": "NA_OpenCanopyLamp_MaskMap.png",
+    "NA_OpenCanopyLamp_LOD1_Emissive.png": "NA_OpenCanopyLamp_Emissive.png",
+    "NA_OpenCanopyLamp_LOD2_BaseColor.png": "NA_OpenCanopyLamp_BaseColor.png",
+    "NA_OpenCanopyLamp_LOD2_Normal.png": "NA_OpenCanopyLamp_Normal.png",
+    "NA_OpenCanopyLamp_LOD2_MaskMap.png": "NA_OpenCanopyLamp_MaskMap.png",
+    "NA_OpenCanopyLamp_LOD2_Emissive.png": "NA_OpenCanopyLamp_Emissive.png"
+  }
+}
