@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_SplitLevelRailMarkerLamp_LOD1_BaseColor.png": "NA_SplitLevelRailMarkerLamp_BaseColor.png",
+    "NA_SplitLevelRailMarkerLamp_LOD1_Normal.png": "NA_SplitLevelRailMarkerLamp_Normal.png",
+    "NA_SplitLevelRailMarkerLamp_LOD1_MaskMap.png": "NA_SplitLevelRailMarkerLamp_MaskMap.png",
+    "NA_SplitLevelRailMarkerLamp_LOD1_ControlMask.png": "NA_SplitLevelRailMarkerLamp_ControlMask.png",
+    "NA_SplitLevelRailMarkerLamp_LOD1_Emissive.png": "NA_SplitLevelRailMarkerLamp_Emissive.png"
+  }
+}

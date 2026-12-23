@@ -1,0 +1,9 @@
+{
+  "sharedAssets": {
+    "NA_BrickArcadeLamp_LOD1_BaseColor.png": "NA_BrickArcadeLamp_BaseColor.png",
+    "NA_BrickArcadeLamp_LOD1_Normal.png": "NA_BrickArcadeLamp_Normal.png",
+    "NA_BrickArcadeLamp_LOD1_MaskMap.png": "NA_BrickArcadeLamp_MaskMap.png",
+    "NA_BrickArcadeLamp_LOD1_ControlMask.png": "NA_BrickArcadeLamp_ControlMask.png",
+    "NA_BrickArcadeLamp_LOD1_Emissive.png": "NA_BrickArcadeLamp_Emissive.png"
+  }
+}
