@@ -1,0 +1,20 @@
+{
+  "source": "size-audit/Skybridge-all-eleven-families-84-FBX-canonical-model-checkpoint.zip",
+  "candidate": "outputs/cs2-shared-texture-pilot/Skybridge-shared-texture-lossless-V2.zip",
+  "fbx_sha_exact": 84,
+  "texture_and_alias_equivalence_checks": 649,
+  "idat_only_pixel_checks": 261,
+  "cross_folder_refs_checked": 456,
+  "unique_png_decodes": 70,
+  "role_checks": {
+    "BaseColor": 135,
+    "ControlMask": 109,
+    "Emissive": 135,
+    "MaskMap": 135,
+    "Normal": 135
+  },
+  "case_collisions": 0,
+  "path_escapes": 0,
+  "original_alias_conflicts": [],
+  "scope": "isolated relocated filesystem model-only; actual game importer/runtime NOT tested"
+}
