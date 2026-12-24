@@ -1,0 +1,46 @@
+[
+  {
+    "scope": "CS2-Skybridge-Assets",
+    "assets": 27,
+    "fbx": 84,
+    "png_before": 247,
+    "png_after": 96,
+    "source_MB": 43.289001,
+    "optimized_MB": 12.40212,
+    "saved_MB": 30.886881,
+    "saved_pct": 71.35041300675893,
+    "delta_MB": 1.303132,
+    "delta_sha256": "46997c4e57a47847c543164326d6466a5afa36cb380f07c75172a1ff8b711932",
+    "candidate_zip_MB": 10.884728,
+    "candidate_sha256": "c0cf3a2e27d32d3abdcd802f744ebd71133bab9e81f2a92291c805e116ed0c9d",
+    "candidate": "Skybridge-shared-texture-lossless-V2.zip",
+    "delta": "CS2-Skybridge-Assets-verified-optimization-delta.zip",
+    "delta_rehydration_members_verified": 237,
+    "parts": [
+      {
+        "file": "CS2-Skybridge-Assets-verified-optimization-delta.zip.part01",
+        "bytes": 400000,
+        "sha256": "0e5137002fb024465a08459d9e78ff95dd3ed198a397ed226f26810c19c6a866",
+        "git_blob_sha": "90317faac858ac8353b1baa6c6859387f7f8417f"
+      },
+      {
+        "file": "CS2-Skybridge-Assets-verified-optimization-delta.zip.part02",
+        "bytes": 400000,
+        "sha256": "61105eb0b89fc616553817be645893efeca644fc329d93e2b3502c6858144409",
+        "git_blob_sha": "13a1b201b50f7af58558d1e3e12e2bd1c8bc0845"
+      },
+      {
+        "file": "CS2-Skybridge-Assets-verified-optimization-delta.zip.part03",
+        "bytes": 400000,
+        "sha256": "92cf1c508035e43db5a1fbda75ca44cbb6d178efbbb4f7072f12963734e8158d",
+        "git_blob_sha": "f4b7d00d322b5ff98064c28da71172d2d363d4cb"
+      },
+      {
+        "file": "CS2-Skybridge-Assets-verified-optimization-delta.zip.part04",
+        "bytes": 103132,
+        "sha256": "c1b441d4cda99b663d0dd41b4228329d3dd6c8430827aac7349aaee4c3197649",
+        "git_blob_sha": "bb91cb91686f378d6f7220442cce552cc7a3eecf"
+      }
+    ]
+  }
+]
