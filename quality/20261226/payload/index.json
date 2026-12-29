@@ -1,0 +1,1364 @@
+{
+  "basis": "pinned_bridge_meshes_plus_hash_verified_maps",
+  "editor": "untested",
+  "files": {
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m.fbx",
+      "base_sha256": "c7ffb562632a6b54446a6d532a7aacd70dbb460360e224f9014ebcb89c986c40",
+      "patch": "2e48fc6ca0e4d0e996a6426ca1e7ccae39c7adf88b98c27be9e8e5b1c9ea61b6",
+      "sha256": "7e573066da55b6206ad1f975544299479235a777eb8beb9a0939c8f8f91636ec",
+      "size": 54476
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_BaseColor.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_BaseColor.png",
+      "base_sha256": "de2e13f120a057d4b1469bd9eb8c52f3b5ff21dc0c1a1c0ed51b0360c24a205e",
+      "sha256": "de2e13f120a057d4b1469bd9eb8c52f3b5ff21dc0c1a1c0ed51b0360c24a205e",
+      "size": 526975
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Emissive.png",
+      "base_sha256": "326248e14299433db9063a98fc2baa4c8a575477545617bea126a11d11ece049",
+      "sha256": "326248e14299433db9063a98fc2baa4c8a575477545617bea126a11d11ece049",
+      "size": 5710
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD1.fbx",
+      "base_sha256": "890703bd63fbe202445f359f25e42847c07053feeba1c3f2db2d7976e78ca99a",
+      "patch": "3dc0490b14d75568f7ad7be1bf782d97a60a3125d22d4eb240e7d6c4982ee26b",
+      "sha256": "1e49768e199d9982fafdd278f191c97bb74e817f24e45eba93fc47cd0a4d4c9c",
+      "size": 41420
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2.fbx",
+      "base_sha256": "408341faf97e361eaff726595ff63b565c2a7e19bce56530e41924fd151c5802",
+      "patch": "fc5f78c2492939039ef7e1a83fc358ff277e1ff75e242497e177d8d871f40a3a",
+      "sha256": "8478b9a71da79fe8328a2d20fee535422d1684cbcdce1f1df18b9042c9834beb",
+      "size": 39020
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_BaseColor.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_BaseColor.png",
+      "base_sha256": "129806029e314cb5c39976208ae395492ba637202c0073431cf9451d793bad1f",
+      "sha256": "129806029e314cb5c39976208ae395492ba637202c0073431cf9451d793bad1f",
+      "size": 103472
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Emissive.png",
+      "base_sha256": "e209f54153ba626fe7ace3570a9263b93a925f6b6773f3446fe0d093363ed2a3",
+      "sha256": "e209f54153ba626fe7ace3570a9263b93a925f6b6773f3446fe0d093363ed2a3",
+      "size": 1828
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_MaskMap.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_MaskMap.png",
+      "base_sha256": "f19e0888dacd40bceb9af3e3239450cfbb96fc2c99b6950422128a54984eecab",
+      "sha256": "f19e0888dacd40bceb9af3e3239450cfbb96fc2c99b6950422128a54984eecab",
+      "size": 1850
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Normal.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Normal.png",
+      "base_sha256": "c7edacc2e0ea63e5b5bcda0fa09b617f511d6edaf3999c7eb43acceae25633dd",
+      "sha256": "c7edacc2e0ea63e5b5bcda0fa09b617f511d6edaf3999c7eb43acceae25633dd",
+      "size": 321716
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_MaskMap.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_MaskMap.png",
+      "base_sha256": "5222950fe6acd2e8d31d8a38f479af7c6119f3d5df5faa94a1f6fbb578e85653",
+      "sha256": "5222950fe6acd2e8d31d8a38f479af7c6119f3d5df5faa94a1f6fbb578e85653",
+      "size": 5730
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Normal.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Normal.png",
+      "base_sha256": "5d06b03e3c844b609c118538843793b0dbe89580c916e29422d853935a91133e",
+      "sha256": "5d06b03e3c844b609c118538843793b0dbe89580c916e29422d853935a91133e",
+      "size": 1563852
+    },
+    "GardenLink-vegetation-split/NA_GardenLink_24m/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/settings.json",
+      "base_sha256": "8affa2b24da8bff4bb55869f888af3d50a3c8e918facf4e722634f9e1e05698b",
+      "sha256": "8affa2b24da8bff4bb55869f888af3d50a3c8e918facf4e722634f9e1e05698b",
+      "size": 414
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01.fbx",
+      "base_sha256": "2f9695a55c77fb3552a4c53a0ad08ec25d4eb44c2913a80497bea7eb63530345",
+      "patch": "a76c18a60dfd88c3ef0310b02ab0f871908eeccd8c73c0b4fcc685bf5bde36c2",
+      "sha256": "3c2e5364c3ce2a17bc4402c0adb4623dd537ed776d78d1953f3be604e1199e49",
+      "size": 46652
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD1.fbx",
+      "base_sha256": "6833080a63eff82e40840d5926a21cdce9a097bdb0ce170364941846373a0173",
+      "patch": "e7817e7451caa8df3dff56abba6b35c5d3ec4f9c151196ae0ca9118083b5995a",
+      "sha256": "95efa8c9b2e2f8ddc7d88e191db0e63486d55f2557aeaa44395a8eb4c56b66fb",
+      "size": 26364
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_01/NA_GardenShrubBed_01_LOD2.fbx",
+      "base_sha256": "72a61b1701946598fb4338607e0f9d6c65e9a23df7d4dcd38857bb10ccd0976c",
+      "patch": "fbbaed63e1e13ae508f8d9ac7445fb3882545ba6b80693a3958928a86b06653d",
+      "sha256": "25f8287080aae7156d47b74d98f45f9f09522e856c7691c47fd18235c2d98bc6",
+      "size": 22844
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_01/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_01/settings.json",
+      "base_sha256": "7ee4358124fe18d4e46bcd5355955c9dc440d982d2fc503cd1f3352006ad6b93",
+      "sha256": "7ee4358124fe18d4e46bcd5355955c9dc440d982d2fc503cd1f3352006ad6b93",
+      "size": 1548
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02.fbx",
+      "base_sha256": "091b033604d31dd962d67332d0a38ab9b083282bc9c19204593f1c5389f4862b",
+      "patch": "767c1ddc1d5407db8b829ad483a733b4a8df792b2bd522f1d1e2fe0852ffb2df",
+      "sha256": "7f3c1d46f401615ab6316b517a7cafa2ead85805955c71ee2a2693cfbcd05e26",
+      "size": 46700
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD1.fbx",
+      "base_sha256": "cc20e70683231189225ac4508011a4994a0ce7c9cdd0669b781faae99c9a9298",
+      "patch": "4541a5cc0af0f03048a0e9b98b76f07e22c8ed7e66420b88f7cb0e9b8ce90eb2",
+      "sha256": "ce1568031a1ed64dd878cdf10114c1dd67c402287bc3de8cf4d93e625cf45f17",
+      "size": 26156
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_02/NA_GardenShrubBed_02_LOD2.fbx",
+      "base_sha256": "5d86696189342516a165172ca577cb201074ba3e00649b91e4d7946162ea7f0f",
+      "patch": "e86a37c633b45099a3cd1c1f7e26d5e145d71dce000835a6e4ba7a2213fb6c2b",
+      "sha256": "01de96ccd26dc97a3df45422b3d3851c5926305ae935598097d107fa8b3589b0",
+      "size": 22844
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_02/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_02/settings.json",
+      "base_sha256": "16820eea37195029395509786fbab6b55ac81500baedf9713f4b32184dd28569",
+      "sha256": "16820eea37195029395509786fbab6b55ac81500baedf9713f4b32184dd28569",
+      "size": 1548
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03.fbx",
+      "base_sha256": "2314ca0768006d2c6e1cc3e744149fb558a20279f96ed82d0219305704e88990",
+      "patch": "471d7bcfcc5874be99020b5b116c96e937a3b56af3d3f64977bb5f2d46f46ad2",
+      "sha256": "da35e4a3ed935a08e0195e016ad8bd48733ab69e6368bc52963c6750b8806c34",
+      "size": 46604
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD1.fbx",
+      "base_sha256": "9dcd922abd9a44c13466c59939358195fa6f0b1885ad4f68573d93bcf432514a",
+      "patch": "4473baf39a8634336cff955414c9cbeabdeade23ab5b81c2dcf5859c03dda631",
+      "sha256": "f5199d2925fe472c3e74f9c5454f7e1caa2817dadda95fb1b88579d71715be96",
+      "size": 26220
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_03/NA_GardenShrubBed_03_LOD2.fbx",
+      "base_sha256": "cd9e1755b07aeaae662b23eb8b04ad51a98320c30c87d8f194deec654fe66271",
+      "patch": "de4e11512868db8080500dd3e1ecbd38acafd6c7a48e625716860f2325fff6fc",
+      "sha256": "f18a43e76e42a7ba64ad456d7e7c51fca72512f175cfcd136b2bdd2116480b51",
+      "size": 22796
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_03/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_03/settings.json",
+      "base_sha256": "a6b6d449acd737d390b33a9fc904ea4d12b9cbe0283b37af0452b26b153001f3",
+      "sha256": "a6b6d449acd737d390b33a9fc904ea4d12b9cbe0283b37af0452b26b153001f3",
+      "size": 1548
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04.fbx",
+      "base_sha256": "79b3f5d89b051b67fdaa2c78cb3fb87483b59c5f68c631fa67ba469be601932c",
+      "patch": "4421173b03f933aa72ee707fe7dcd495cda7a3989583112edc193137e7e6c7c1",
+      "sha256": "5516cfa0af3b37213b1c89c10de7313b74f630bc93e10dcf9c26cbf1d593ec66",
+      "size": 46636
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD1.fbx",
+      "base_sha256": "89acda37d61acbde026ca961155b6aae01e01270f0b86a224c9dc6d7f4697a3c",
+      "patch": "ed82648a98d2ffbff08ac3c04a1feb907940f5a74b976ac1c8fdfdc4054acb8b",
+      "sha256": "de16fc0ddbe75d166229a385c0e4f51fd166f0213165745c9c20f0101d62f6ee",
+      "size": 26172
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_04/NA_GardenShrubBed_04_LOD2.fbx",
+      "base_sha256": "c04865cf9f93372b2b0cf6e24eacd15def4a3ab4176feee16db848cea9852ab3",
+      "patch": "593f90d9bd2fa2c8060587975fd43ee3f5cc53001c7e33c29eb0d5586c3ff024",
+      "sha256": "57a86aac8816258454a9ef57be9bb1e39135fa19fe53afd4be36368a90e59160",
+      "size": 22844
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_04/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_04/settings.json",
+      "base_sha256": "58486e90f212079c955ece96edfc705eea769fd6eb74aa82d40c56d748c3ac11",
+      "sha256": "58486e90f212079c955ece96edfc705eea769fd6eb74aa82d40c56d748c3ac11",
+      "size": 1548
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05.fbx",
+      "base_sha256": "3feb82bfe0b05f7b3aabf822227e4e1ef0561730b6c55ed414496851d3e63fbf",
+      "patch": "543ae70a4df3d89f1e80b355d26b98071120c1deb018a3004037268d367c71af",
+      "sha256": "0b57ddfa249a223883e3ed12ba35c2712ca410c26d08c6f7b42380d55db7a66f",
+      "size": 46636
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD1.fbx",
+      "base_sha256": "4e57203302591490fab97e5b69b94ecd040d31d4a9a9910b9a582ea87336e1a4",
+      "patch": "02a2e97552b0b30b756b66e6926629d82f4a640b456a5479c78a98fcc67c2568",
+      "sha256": "911479581557a76e26afd997b22866963ffc35420808b4a5fe39f22391e4738e",
+      "size": 26172
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_05/NA_GardenShrubBed_05_LOD2.fbx",
+      "base_sha256": "bb8daad0494cd035d467ff838c92979d02b15dc6938ee07b2310ff67ee513076",
+      "patch": "27bdce1aae970b946aa0d67eeea044510ea115da64fd4f7501c068f93bec752d",
+      "sha256": "2f0bcc217af166571dcd0853677afe183579eb30bf3aa3e1831111e62ee34ca1",
+      "size": 22828
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_05/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_05/settings.json",
+      "base_sha256": "52267dd264df18e11b811f3afbb38e05d95a948f293b152dcf4e25cb33bc12fb",
+      "sha256": "52267dd264df18e11b811f3afbb38e05d95a948f293b152dcf4e25cb33bc12fb",
+      "size": 1548
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06.fbx",
+      "base_sha256": "102eade95025780db4b477d1d5ad86525c0c8385dadd14f4cd86651229cfb022",
+      "patch": "7c75061d65bd4be668ecafd931eeda425759d43be0831e1771307b0ad6011f55",
+      "sha256": "9d9256a480f48ea0d3fc14bf44e4b2cf276a2a775b1aa8482cee8ae9fab6a037",
+      "size": 46556
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD1.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD1.fbx",
+      "base_sha256": "24356e633261af57fb1572d52d947c2fe8ebe584d1a99ab89fa1a3fdd3ec08bf",
+      "patch": "36021010f3681120802f53095913aa9b9ea0b6e5e07e2c8a288d629710b6c2e8",
+      "sha256": "93b6ccc59e58b63e433fcc3e2f8d43f8ff74ab66470797e109586d93201dad40",
+      "size": 26204
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2.fbx": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_06/NA_GardenShrubBed_06_LOD2.fbx",
+      "base_sha256": "2bc6a72670d0c5efb3076a4aa8bea7c15ef4b64210f18bfb1a1f8fd5ef5f1afc",
+      "patch": "6d6ce5aea0c45b1da377f0cd6622f1d79553cdd2a5838a76b29b88758ccfbf29",
+      "sha256": "99cbae72b9a8438d0fe8f48ea32d38eac81da668a2394043bf6ac04c55440860",
+      "size": 22716
+    },
+    "GardenLink-vegetation-split/NA_GardenShrubBed_06/settings.json": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenShrubBed_06/settings.json",
+      "base_sha256": "d5f51a0954305499f5ef42da317b38afa47402a19e8f8305c7bcec9ab0e1fff9",
+      "sha256": "d5f51a0954305499f5ef42da317b38afa47402a19e8f8305c7bcec9ab0e1fff9",
+      "size": 1548
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m.fbx",
+      "base_sha256": "87c256186e3f01814ab076a8036dd0cf1108f18e70095e84373a03ae2acefdbb",
+      "patch": "c23ee42c9642d94ca60d487d9b119710f6c4c2a03f68ff8b6c3531810b138321",
+      "sha256": "5ab658fa341128bc5b453dc846c59d65934575ba42469007328793d59626270c",
+      "size": 23948
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_BaseColor.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_BaseColor.png",
+      "base_sha256": "36e4b182f75e3b0bbb89667dd73c3d8d3d951b0b52f73dcedeb3fdaa27da91d4",
+      "sha256": "36e4b182f75e3b0bbb89667dd73c3d8d3d951b0b52f73dcedeb3fdaa27da91d4",
+      "size": 569108
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_Gls.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_Gls.fbx",
+      "base_sha256": "66d2afd4e3b1dc339fac11b33e4d82da32a5b6b54c1e6c976624c79a2fdd1f46",
+      "patch": "e8cea04475ca03075563ab0e2e110f0d2b22bd28b3387e04b70a950d5ca51c8e",
+      "sha256": "118026a28132a1cdf40dad19b0aa0968581a5eb035a295ce3de167863070caa8",
+      "size": 15132
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD1.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD1.fbx",
+      "base_sha256": "e701617c5b7444b88ea73fb9dd38880eaf418bbe82cce4dd8c957feb88d6b70f",
+      "patch": "d2bee8b68cfeb8b24acface47121d205bba0f3937649e38f1d15f68ccabf96c5",
+      "sha256": "00484d3802d6e3490e16235dbc3f308f4ad6d10ec25f4ac6f0207cc64a5f43ef",
+      "size": 22492
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD1_Gls.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD1_Gls.fbx",
+      "base_sha256": "83ce0fd12ce0bbd0e52a0ef12d78d22aea79b67a2d7917d5866e8ac287558465",
+      "patch": "b165d4b90661848571e20fce510db3830763baaaa0fb9addddb558d8481ebadd",
+      "sha256": "7cec989541aaad206e4b5c57715188c62db675f21180fdb8599cf03305781186",
+      "size": 15148
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2.fbx",
+      "base_sha256": "9d90fdd577745faa9e2f2fc183fdd4996468375327a740220eee65a13a309b2f",
+      "patch": "72a3765cda9a15511c8a518a951eed63978c84bb885621fe527bc0c172d3d811",
+      "sha256": "f0738609ad2a11ed2c5aabdb6125b03fa3f471668f01ff1046ff4bd72e1f045b",
+      "size": 22444
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_BaseColor.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_BaseColor.png",
+      "base_sha256": "a4764bad31b73fd2f26b141aa50fd13e5fb1d7cbbd7db91112e412ad7320b5a0",
+      "sha256": "a4764bad31b73fd2f26b141aa50fd13e5fb1d7cbbd7db91112e412ad7320b5a0",
+      "size": 104347
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Gls.fbx": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Gls.fbx",
+      "base_sha256": "c82086ab3b9614b825cfd06580c5ebf4378e140c5b1fd68a535ac0df2cdf961e",
+      "patch": "b4aabaffd694995f34f8ba4fa89845e4703b66ce79fe7c3ad554b7436306f452",
+      "sha256": "5f317f3a457e9cbb030fde8d76449d5c99bea1f040482e43fb723b4fced91df3",
+      "size": 15148
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_MaskMap.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_MaskMap.png",
+      "base_sha256": "3fd0c6a99b57cca941cf7fd08a12ed1b84bf20b63c78e833c8631c6f067e8696",
+      "sha256": "3fd0c6a99b57cca941cf7fd08a12ed1b84bf20b63c78e833c8631c6f067e8696",
+      "size": 1886
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_MaskMap.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_MaskMap.png",
+      "base_sha256": "cf7ab168a48919b6136769a9cac1142008bc444b984e00d22164cd6f23a542fb",
+      "sha256": "cf7ab168a48919b6136769a9cac1142008bc444b984e00d22164cd6f23a542fb",
+      "size": 5714
+    },
+    "GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_Normal.png",
+      "base_sha256": "3d873d67af1870e686e3e1b2aa7589f594d94b0c2775f71f2aaa88fe88fc4bab",
+      "sha256": "3d873d67af1870e686e3e1b2aa7589f594d94b0c2775f71f2aaa88fe88fc4bab",
+      "size": 4544
+    },
+    "GlassGallery-native-Gls-exact-source/settings.json": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/settings.json",
+      "base_sha256": "c48b380ad40cc26ff2fd0c2ed63b86032f4b48b17480701505a0ce5cfecb79da",
+      "sha256": "c48b380ad40cc26ff2fd0c2ed63b86032f4b48b17480701505a0ce5cfecb79da",
+      "size": 434
+    },
+    "NA_BrickArcadeLamp/NA_BrickArcadeLamp.fbx": {
+      "base": "reference/NA_BrickArcadeLamp/NA_BrickArcadeLamp.fbx",
+      "base_sha256": "11a41e0e2a327b0dd9933f47b9420fa0ae13f44a5d6eb71319c6e19cbd7a606e",
+      "patch": "4ac84a9383b0e2462077849e79d4ff36cd1df45f5e00834bf0efc802983601ea",
+      "sha256": "c43f98c3d6a9ada188e6a9cbc0bc8d0b0238378526ea595073751ddec30dcc92",
+      "size": 20204
+    },
+    "NA_BrickArcadeLamp/NA_BrickArcadeLamp_LOD1.fbx": {
+      "base": "reference/NA_BrickArcadeLamp/NA_BrickArcadeLamp_LOD1.fbx",
+      "base_sha256": "9faec8a7e69a24686e1ca3711a3a414c03edf136a00d0555d6da1e260efab4c0",
+      "patch": "e07efc9b831a548aecddf253aaf0edbd19411dca49723d4b85d643ecd03afd5b",
+      "sha256": "0b9691a6807b65da982ef76ba974052196d7cf37daee2bcb2da3de6f1b12b39c",
+      "size": 20236
+    },
+    "NA_BrickArcadeLamp/NA_BrickArcadeLamp_LOD2.fbx": {
+      "base": "reference/NA_BrickArcadeLamp/NA_BrickArcadeLamp_LOD2.fbx",
+      "base_sha256": "e38082a019c5870935d6d119306f8b126754c0d8a4f2845b53788c80d4011a77",
+      "patch": "94ce72bb55c08121fe70d01bcb4101d270dbd01d3686194d3c4604a1b2c04604",
+      "sha256": "29f6c4e777215c662b8510493f4e2185c1b7926f54b8e860b6d8f19898c50149",
+      "size": 20236
+    },
+    "NA_BrickArcadeLamp/settings.json": {
+      "base": "reference/NA_BrickArcadeLamp/settings.json",
+      "base_sha256": "ea4a76d6db94ba107a888cce625de4f0674441a12fe9db473ec3f6d652cd3046",
+      "sha256": "ea4a76d6db94ba107a888cce625de4f0674441a12fe9db473ec3f6d652cd3046",
+      "size": 1548
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m.fbx": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m.fbx",
+      "base_sha256": "d177d9f84c4f9e358ebd87c0334d93187de0ec915b9a9e5afccba9489b9aef23",
+      "patch": "dd00b69a8426d8d3f26eb9154206b4b0e5d35e3f8922c70930151a03f693ef01",
+      "sha256": "b0e882c22e8067c3940423080803080fcd76293035ec70279a302658f56d08bf",
+      "size": 131324
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_BaseColor.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_BaseColor.png",
+      "base_sha256": "4cb19d500dfff9b7a61f2ab355c2f089e677e08d1066fdbf8984a0496d60b339",
+      "sha256": "4cb19d500dfff9b7a61f2ab355c2f089e677e08d1066fdbf8984a0496d60b339",
+      "size": 613632
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_Emissive.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_Emissive.png",
+      "base_sha256": "26227099ed1172598d2e549b8095040f925c0d67ca7348dc1c5c9b9528376fb4",
+      "sha256": "26227099ed1172598d2e549b8095040f925c0d67ca7348dc1c5c9b9528376fb4",
+      "size": 5703
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD1.fbx": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD1.fbx",
+      "base_sha256": "609db971322cf0a83d8f40b847e62e900ff5b4dab62f9251e23a1ec4490237d8",
+      "patch": "2feb287e2b4e27e8e936aa694f98e061596579d4a8965ac6ebcb7344239f5450",
+      "sha256": "798f2be7dd439f00c6a2aefd5f1e767c759c43534fcc08d7f927348b39a025e3",
+      "size": 91996
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2.fbx": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2.fbx",
+      "base_sha256": "80fd659d5400ce8fe3234a05c0fda33115ad7d61c548d29f28a0d78f549608ff",
+      "patch": "fc67f6cddecde34b76092b0bef71d046cfe386389127a396776eeeab47cbbf1d",
+      "sha256": "f24782ef45671f09169e4634ec05e8ec8dcbfc001f47197c6fc61b25eb781a94",
+      "size": 64124
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_BaseColor.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_BaseColor.png",
+      "base_sha256": "dbf0cde2b3413cf29c5a06696101eca54e8284c2fa97b214f8a4becb3f67fed4",
+      "sha256": "dbf0cde2b3413cf29c5a06696101eca54e8284c2fa97b214f8a4becb3f67fed4",
+      "size": 150051
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_Emissive.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_Emissive.png",
+      "base_sha256": "855717f6d5946a6aca6adfd89d0833c9a055471a92f4422663d5b088af29c222",
+      "sha256": "855717f6d5946a6aca6adfd89d0833c9a055471a92f4422663d5b088af29c222",
+      "size": 1821
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_MaskMap.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_MaskMap.png",
+      "base_sha256": "ea784b54b2ec7dbeea541bd9b9e9a2b065930f0ff362928e8eaf234cc47dee2d",
+      "sha256": "ea784b54b2ec7dbeea541bd9b9e9a2b065930f0ff362928e8eaf234cc47dee2d",
+      "size": 1848
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_Normal.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_LOD2_Normal.png",
+      "base_sha256": "20faa4cd6765a1bcc439871fe80d3b38906c9ff70dc4ce47e40901afb45ab4c4",
+      "sha256": "20faa4cd6765a1bcc439871fe80d3b38906c9ff70dc4ce47e40901afb45ab4c4",
+      "size": 182075
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_MaskMap.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_MaskMap.png",
+      "base_sha256": "6657a68211a0ea3dd5f6766b110235f2a7c3ea5033d1391a4ca337fe0757408a",
+      "sha256": "6657a68211a0ea3dd5f6766b110235f2a7c3ea5033d1391a4ca337fe0757408a",
+      "size": 5729
+    },
+    "NA_BrickArcade_16m/NA_BrickArcade_16m_Normal.png": {
+      "base": "reference/NA_BrickArcade_16m/NA_BrickArcade_16m_Normal.png",
+      "base_sha256": "4797554ff06505a227a06a8c8b4ff9cfee095966b800d383ca9ec120b346022c",
+      "sha256": "4797554ff06505a227a06a8c8b4ff9cfee095966b800d383ca9ec120b346022c",
+      "size": 968709
+    },
+    "NA_BrickArcade_16m/settings.json": {
+      "base": "reference/NA_BrickArcade_16m/settings.json",
+      "base_sha256": "0fe33181e7b60b09f1b21d429c9b9c683b6d93dbcb280791bbd94fa17f433d36",
+      "sha256": "0fe33181e7b60b09f1b21d429c9b9c683b6d93dbcb280791bbd94fa17f433d36",
+      "size": 424
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp.fbx": {
+      "base": "reference/NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp.fbx",
+      "base_sha256": "176bbfe086802d9eef28623a8b724aedde35e6763a671b9c05658d3cd9f58db4",
+      "patch": "b8b5ef494910e697345f8c2490acda17c4547b9102658dd0a2e50acf4928a3f2",
+      "sha256": "7463b62c574c6373c042a1aa89c729f6c08a9dc22b8a03defbb1677477561513",
+      "size": 20156
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD1.fbx": {
+      "base": "reference/NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD1.fbx",
+      "base_sha256": "be8a40c03c878f673c8f168f406d641af0e5769870a378e059449808ecba3741",
+      "patch": "2f8e3bd9131c076ac0d7284187abccc0f442d07f9bdd7d7304de6e3dabfe9faa",
+      "sha256": "1768c6a29f84a2d6874f4b72f024ce3afbcdaf9cd9c4420e1ce555299f59c4a5",
+      "size": 20188
+    },
+    "NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2.fbx": {
+      "base": "reference/NA_DoubleDeckLowerLamp/NA_DoubleDeckLowerLamp_LOD2.fbx",
+      "base_sha256": "769bf3efe30a88c5cfc3da56a18e8c53a4a490e3b55f23d50f9ea864aa4623a5",
+      "patch": "6cdbcfed41c00e066ae489ac22cef7bd9080efe1c999ca435290c33bd0d69b8e",
+      "sha256": "7755991116adedf5ded4c584274fb62d2307dc6adc25a2e93bff5f7869d2fc05",
+      "size": 20188
+    },
+    "NA_DoubleDeckLowerLamp/settings.json": {
+      "base": "reference/NA_DoubleDeckLowerLamp/settings.json",
+      "base_sha256": "2b1a35110a6540f609eeb8808497dc6b354bfcab3785ab308c8bc4b263c827cc",
+      "sha256": "2b1a35110a6540f609eeb8808497dc6b354bfcab3785ab308c8bc4b263c827cc",
+      "size": 1578
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp.fbx": {
+      "base": "reference/NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp.fbx",
+      "base_sha256": "a40801164c1eb7ee8150dbf3bda71734e18d4f94f91c933f64935c98c4564a75",
+      "patch": "adf03600d1f94c1d3a3c11b08a7957227b11965d812ebbade0ed05706e1de92e",
+      "sha256": "3b0dbf1be9a719bb2811e3f382e8b8304b2d318d8f854a7f19f9ff9c4cba20ee",
+      "size": 20140
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD1.fbx": {
+      "base": "reference/NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD1.fbx",
+      "base_sha256": "c62105b5e985eba32b2272b9c6302d83c309e73e9851d6fc0b3ab91f51042399",
+      "patch": "9ff376e30dec136f10b7d08d9bd4584e414b293a71dad192f2e2ca6536e7834d",
+      "sha256": "72beb05b512d3e24329628c0f2e6cc69af7529168e5eb2eacc7c9e8d52e4697d",
+      "size": 20172
+    },
+    "NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2.fbx": {
+      "base": "reference/NA_DoubleDeckUpperLamp/NA_DoubleDeckUpperLamp_LOD2.fbx",
+      "base_sha256": "3a978a97cb898da4d21b7b575ad66a37fd7bc71a3bc3db4b38900ffca9f317fc",
+      "patch": "0d6585d8669d6df30c658b7a7af30185e8f343cd4a5f8688cdd7a6d59e66be97",
+      "sha256": "d849caf4d63cfbe8b767837f910e47b9f9463fa634521e0a46627a7d87852be7",
+      "size": 20172
+    },
+    "NA_DoubleDeckUpperLamp/settings.json": {
+      "base": "reference/NA_DoubleDeckUpperLamp/settings.json",
+      "base_sha256": "41d3c0d9ad8e98fe00246c09bd2eac2911063d3fdd9e2fde13b69c0631b53c03",
+      "sha256": "41d3c0d9ad8e98fe00246c09bd2eac2911063d3fdd9e2fde13b69c0631b53c03",
+      "size": 1578
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m.fbx": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m.fbx",
+      "base_sha256": "ff5d4e25cd1fb6744f8e2e1348b9fde0f89155d7cada4b7d4b4d27c8d5ea5a5e",
+      "patch": "9aa9ff684c3893b3a2b261730a12d6798dd213b8bcbcedd099e3adbc68dbfc93",
+      "sha256": "9d4105a37ab944f02705a2dc9ee9f5f46f970be5c83d5b6c194b20eebe89ad09",
+      "size": 62124
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_BaseColor.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_BaseColor.png",
+      "base_sha256": "32b41a677132aeedac7d20c8a61039acc7f3cb3ade4845ce11622e66d29c5736",
+      "sha256": "32b41a677132aeedac7d20c8a61039acc7f3cb3ade4845ce11622e66d29c5736",
+      "size": 494014
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_Emissive.png",
+      "base_sha256": "326248e14299433db9063a98fc2baa4c8a575477545617bea126a11d11ece049",
+      "sha256": "326248e14299433db9063a98fc2baa4c8a575477545617bea126a11d11ece049",
+      "size": 5710
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD1.fbx": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD1.fbx",
+      "base_sha256": "41f4d9669858e16306c325c5bab5ade5bdbaebc06c184d73fdbeaf4a6fd568c4",
+      "patch": "a56fabd4aa784e86ab7979a63c8c6c5782a4a8fcb45a7c51ff62a6bdf65e280c",
+      "sha256": "157e7ca8a7a6e3b4587efcd9a993461e0c9bc981d714c01a9cc50d861793fdf5",
+      "size": 47404
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2.fbx": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2.fbx",
+      "base_sha256": "d40b2357f6eee4c5311a216c5e230f941eb1a2def06c1b5cce6f6f60d8bbb633",
+      "patch": "8089655c16ecae73db36ff5fb1f7ea4b9f023f0fb66b6967340bbfad33c73ab6",
+      "sha256": "8017674c5c0437d4d94bd0e836999950fb78cdd4cf948c70cec21509413249cd",
+      "size": 43756
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_BaseColor.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_BaseColor.png",
+      "base_sha256": "d75410f5aae4d62f220778252a51870de94653973e886a246548ce5da3313e96",
+      "sha256": "d75410f5aae4d62f220778252a51870de94653973e886a246548ce5da3313e96",
+      "size": 94404
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_Emissive.png",
+      "base_sha256": "e209f54153ba626fe7ace3570a9263b93a925f6b6773f3446fe0d093363ed2a3",
+      "sha256": "e209f54153ba626fe7ace3570a9263b93a925f6b6773f3446fe0d093363ed2a3",
+      "size": 1828
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_MaskMap.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_MaskMap.png",
+      "base_sha256": "255e2894c212fd3470c17e3975b86bde9e43d42c1e4896aef33f2f4f9b576a86",
+      "sha256": "255e2894c212fd3470c17e3975b86bde9e43d42c1e4896aef33f2f4f9b576a86",
+      "size": 1851
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_Normal.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_LOD2_Normal.png",
+      "base_sha256": "f2de4ec087b0bc5155967b622ccadf9468aef0188aac1c37f576ef08a35eceda",
+      "sha256": "f2de4ec087b0bc5155967b622ccadf9468aef0188aac1c37f576ef08a35eceda",
+      "size": 305484
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_MaskMap.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_MaskMap.png",
+      "base_sha256": "deaa1e62e8f2ffb2b20f4b3fafb9a544e807bc39034bcb195547658904563f87",
+      "sha256": "deaa1e62e8f2ffb2b20f4b3fafb9a544e807bc39034bcb195547658904563f87",
+      "size": 5734
+    },
+    "NA_DoubleDeck_24m/NA_DoubleDeck_24m_Normal.png": {
+      "base": "reference/NA_DoubleDeck_24m/NA_DoubleDeck_24m_Normal.png",
+      "base_sha256": "0d7df7ae0ba2be78f034877d9a933a3b25f7affe66edfc6784bc71763bfc23a3",
+      "sha256": "0d7df7ae0ba2be78f034877d9a933a3b25f7affe66edfc6784bc71763bfc23a3",
+      "size": 1457925
+    },
+    "NA_DoubleDeck_24m/settings.json": {
+      "base": "reference/NA_DoubleDeck_24m/settings.json",
+      "base_sha256": "0e61913e32a0bac85d6068db1d64f68b1c8928d8305fd392355163c5f789e4d5",
+      "sha256": "0e61913e32a0bac85d6068db1d64f68b1c8928d8305fd392355163c5f789e4d5",
+      "size": 414
+    },
+    "NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp.fbx": {
+      "base": "reference/NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp.fbx",
+      "base_sha256": "5268761a22613befb39670671de73bfedfa50a718cc0fb9956d1df227c053349",
+      "patch": "5a369b5d00fed0b137c04e88319bafe6caca261140cfc3d4cbb026a421e0fffc",
+      "sha256": "6e089ee14357604dccedb6f8a4fc920289dab924cba1da3ce3752a2284169013",
+      "size": 20620
+    },
+    "NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp_LOD1.fbx": {
+      "base": "reference/NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp_LOD1.fbx",
+      "base_sha256": "2e11cefc4f4b8b1b97324525b2e10716a904bed59b3dc046ed3d4d423aea65c5",
+      "patch": "37aeaf2f8b36e139e2d29d5fd0c6c8ef9cfc0f87ddc3ba83343d73ae40da2697",
+      "sha256": "821995a8039e4844e724f6e30feb69ea99a8c9935333a70ffe9816d6e30f3ff5",
+      "size": 20652
+    },
+    "NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp_LOD2.fbx": {
+      "base": "reference/NA_FoldedRampPendantLamp/NA_FoldedRampPendantLamp_LOD2.fbx",
+      "base_sha256": "dd54f47ec8f6bf4aa6217ec0a8139b591866bbb848782552463eae5ead66e6d6",
+      "patch": "a9e48d724d566e7e8a941438d27e55fc97e439a0c4d1f7f83aa073edec4bcb11",
+      "sha256": "1e4b77a7bbfe2644b02f536f4a13aa98ed89e172d3bc1225dcad60c8f9c6b2c2",
+      "size": 20652
+    },
+    "NA_FoldedRampPendantLamp/settings.json": {
+      "base": "reference/NA_FoldedRampPendantLamp/settings.json",
+      "base_sha256": "c2a474bae066bad8e49609235fe7201c8d54454970dc7e4c0a08eca7bccf11a6",
+      "sha256": "c2a474bae066bad8e49609235fe7201c8d54454970dc7e4c0a08eca7bccf11a6",
+      "size": 1878
+    },
+    "NA_GardenBollard/NA_GardenBollard.fbx": {
+      "base": "reference/NA_GardenBollard/NA_GardenBollard.fbx",
+      "base_sha256": "610638c2871c02590f14f120883713f3b77588a7365f3f5adb6ffa07f2c5c8b0",
+      "patch": "a6d4941d1e8f83a5d8ab5532815928400125ce70704eb6a80afdbdedeb94ea2f",
+      "sha256": "c3d43e8b653327dfd11dee57f52ccf26d0e0273926891e0ecb1fce77149cedf8",
+      "size": 20156
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD1.fbx": {
+      "base": "reference/NA_GardenBollard/NA_GardenBollard_LOD1.fbx",
+      "base_sha256": "c3b86723c8eb5ebe208c0814f50c36e70d6a17f5a865fcac0c9ab07957bed5a0",
+      "patch": "d30a8b8e778d232c2e5ddaf095762b5c062a336f863726d37b600f1d9eec3cf2",
+      "sha256": "93428499115a30d8543a0a904a56224d6d8534d0b631e8184127225a0aba4de5",
+      "size": 20188
+    },
+    "NA_GardenBollard/NA_GardenBollard_LOD2.fbx": {
+      "base": "reference/NA_GardenBollard/NA_GardenBollard_LOD2.fbx",
+      "base_sha256": "b27db9651a129db053610f923a6eb07022bd32ca2dea49e2da7d53db3c003621",
+      "patch": "34d09148622ad1fb999d081ca442c6381d40d6ba102659bbedcb5452b70a611d",
+      "sha256": "4ce8f42bdf9f909aa3b4b3a453a44e174e59352ff0c349a48eed5746055cf492",
+      "size": 20188
+    },
+    "NA_GardenBollard/settings.json": {
+      "base": "reference/NA_GardenBollard/settings.json",
+      "base_sha256": "5109d32108200ec8a223e32810d1c5af45c3afddb2c83378b1b35fdedf9e99d7",
+      "sha256": "5109d32108200ec8a223e32810d1c5af45c3afddb2c83378b1b35fdedf9e99d7",
+      "size": 1908
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp.fbx": {
+      "base": "reference/NA_GardenCanopyLamp/NA_GardenCanopyLamp.fbx",
+      "base_sha256": "3c96712f1778987f33234b4822129e0236f546b7dbfc97b54f15d371580282fa",
+      "patch": "29205108e2dc9fb37a6a74b6e39a6566b1305b0b69e01a3b8d6882fb8cf7c0c7",
+      "sha256": "5ec2ff21f5f6001c7d62271b1154d1eb6cc86f94f0a31188177920f0082122df",
+      "size": 20012
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD1.fbx": {
+      "base": "reference/NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD1.fbx",
+      "base_sha256": "f86497606d5e79205ec2c4e0d1b8d02c9422d140fd66e78400a419e2ec184f98",
+      "patch": "86a6d92fb3c74b638cf8eb013dcc52ba97bfb54bfc6b329ecc7a0fbde3a1d3cc",
+      "sha256": "8ea06bb72d59d747c7134ddd572dd72bfa23030eb0e2ef360ba1e1226cf8def0",
+      "size": 20044
+    },
+    "NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2.fbx": {
+      "base": "reference/NA_GardenCanopyLamp/NA_GardenCanopyLamp_LOD2.fbx",
+      "base_sha256": "9deabf56c6698c26185f29d2e6d703cc7e54906027852cfd3c2ffcd7f1126443",
+      "patch": "7e1ab110e2318e7f3f454e034292a4b096cd7f76b58898941c525eda064ac799",
+      "sha256": "46cdf468c8ac47270fd114d58df705dd3c0f2aa4c8e6c8e8984307e90bcf1363",
+      "size": 20044
+    },
+    "NA_GardenCanopyLamp/settings.json": {
+      "base": "reference/NA_GardenCanopyLamp/settings.json",
+      "base_sha256": "e0ee563cd6ea92290d6ee514590ae8b2b2b957c3819ca2a59cc25675c79b2f3e",
+      "sha256": "e0ee563cd6ea92290d6ee514590ae8b2b2b957c3819ca2a59cc25675c79b2f3e",
+      "size": 1953
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp.fbx": {
+      "base": "reference/NA_HighTrussLamp/NA_HighTrussLamp.fbx",
+      "base_sha256": "918a45543febfbc3b186cfb93489299b85a8059f1e57c9975f96755469f926ad",
+      "patch": "bb3d0cd0a245c018efa9e1507dda2fad3e34bf720720bc840a95b7d0e3ec4a1c",
+      "sha256": "77d1add4fa80c2b2e00f1c2ff7459d2dbc48629d6768ed124c4415f748a5d1d3",
+      "size": 20092
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD1.fbx": {
+      "base": "reference/NA_HighTrussLamp/NA_HighTrussLamp_LOD1.fbx",
+      "base_sha256": "2fc7edef13bfd89a5a1a0b6d6ac3f13a7a25c8d168b735ef5ea1ef1c22f6ab6c",
+      "patch": "29cedc499ff6882e09054ff65631c489807188d2aa0a331fe6c17506e7cc340b",
+      "sha256": "e176dd613938860fbb4111306a479a8699fdb29bfa0e0bc053f878ca0fcde880",
+      "size": 20124
+    },
+    "NA_HighTrussLamp/NA_HighTrussLamp_LOD2.fbx": {
+      "base": "reference/NA_HighTrussLamp/NA_HighTrussLamp_LOD2.fbx",
+      "base_sha256": "0439e6b6ab1aeabffeb50b8aa0b8b964a1a9254bc6ca093b4a1ad9fe116ff69a",
+      "patch": "69cdb851297fbf6f73fdc6f9e8a16ed998a802492f024abe0073da1ffbc7addd",
+      "sha256": "e55b72e9759df841663cb8b23bad98875e1bc91a32311373b85d7878a7fd3929",
+      "size": 20124
+    },
+    "NA_HighTrussLamp/settings.json": {
+      "base": "reference/NA_HighTrussLamp/settings.json",
+      "base_sha256": "3e8bf11b9ccbc15b6f8f9f0fbe93c9dff1bbe37b757187a5d70b61002975e311",
+      "patch": "a3b42cb5998a64fd099de8ca0a995f63bdb13414057bf88bdebe349824305ba3",
+      "sha256": "5d93f7941062d3c9ed296d921c3c4a2d0b74b7a1dc3caa7540ec1f4fea941a15",
+      "size": 1453
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m.fbx": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m.fbx",
+      "base_sha256": "1a65cdf0acb7141cd65f55b0977f03fa04b5672e212eab43613123bf6fabf52c",
+      "patch": "01b4c2c40714211862fff05dfa6f42e23f4fcd7a68513e98a23d35eda5071069",
+      "sha256": "10a5e5011d1f78e0115838809ae6a566b6b7906ef02ee56f11861fa6afd285bb",
+      "size": 42572
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_BaseColor.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_BaseColor.png",
+      "base_sha256": "06140520446711acdc5e8aa3d1ddeab92a9d6878308a6d7aacba47ccef242e47",
+      "sha256": "06140520446711acdc5e8aa3d1ddeab92a9d6878308a6d7aacba47ccef242e47",
+      "size": 40982
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_ControlMask.png": {
+      "patch": "dfe11b468f9abe488baaa7aac9f1097eea604ed21d8bf0bbcd60f29788316b3f",
+      "sha256": "b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95",
+      "size": 1097
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png",
+      "base_sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "size": 1832
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD1.fbx": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_LOD1.fbx",
+      "base_sha256": "4145187fcd688eebaae2107c159363203fa1f6bb8042e99bc477b568259ecf6c",
+      "patch": "a73370019259b6f838df006d512cb6943d6640e94cfba2d885d1f463bdd5d645",
+      "sha256": "301d13dad6628f9086abbdae6c2ab25b2f452ede4e3a2c7175f0d8416dee3868",
+      "size": 37804
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2.fbx": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_LOD2.fbx",
+      "base_sha256": "9a319ba2c2b8b796fd98e947d63aabba493371d193d69e82e1f797d841a154cf",
+      "patch": "601a7d436a81822eba2881cbe45fcc70e2654c301a283e5f9e417cafa858208f",
+      "sha256": "2ca995c920c869f6ed81fba77f62ba8aa4dc7cb72edb87a280d7bb0d831aa56a",
+      "size": 35324
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_BaseColor.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_BaseColor.png",
+      "base_sha256": "06140520446711acdc5e8aa3d1ddeab92a9d6878308a6d7aacba47ccef242e47",
+      "sha256": "06140520446711acdc5e8aa3d1ddeab92a9d6878308a6d7aacba47ccef242e47",
+      "size": 40982
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_Emissive.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png",
+      "base_sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "size": 1832
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_MaskMap.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_LOD2_MaskMap.png",
+      "base_sha256": "2388b7e1a1a873b38ec9c7b0ae8f1a88d476fba717ef9fbc258603e4ba143a41",
+      "sha256": "2388b7e1a1a873b38ec9c7b0ae8f1a88d476fba717ef9fbc258603e4ba143a41",
+      "size": 1901
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_LOD2_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_MaskMap.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_LOD2_MaskMap.png",
+      "base_sha256": "2388b7e1a1a873b38ec9c7b0ae8f1a88d476fba717ef9fbc258603e4ba143a41",
+      "sha256": "2388b7e1a1a873b38ec9c7b0ae8f1a88d476fba717ef9fbc258603e4ba143a41",
+      "size": 1901
+    },
+    "NA_HighTruss_32m/NA_HighTruss_32m_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_HighTruss_32m/settings.json": {
+      "base": "reference/NA_HighTruss_32m/settings.json",
+      "base_sha256": "2122a4aec7725ac7739b0fc80cdb083af17c5eb479cd8705df96d1074045c36a",
+      "patch": "aeb016d5fcafb598f61a2698c156db453c5965026f9df8301832af75a66b9676",
+      "sha256": "b439b5436b185579f62f0bb1d4f498cca237908f403212c7eb53468824a49f43",
+      "size": 781
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp.fbx": {
+      "base": "reference/NA_OpenCanopyLamp/NA_OpenCanopyLamp.fbx",
+      "base_sha256": "b65c56910da0622af54234234cac7ada0a40700cdd967f6824dad124ef054e10",
+      "patch": "3aef5917965ad4a9195575034f3f97fcac50cb6a8ff36bb0ae3d9a3c41ec392b",
+      "sha256": "8a0167c0562e94c808f9b405b9c9880036269c8b02fe34a8a9340ad270ec5e88",
+      "size": 20524
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD1.fbx": {
+      "base": "reference/NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD1.fbx",
+      "base_sha256": "e00a81768cb88716171638efd84b1e026c43bc85e761eb477dba7bc5e23f993a",
+      "patch": "2e1d51deef27b37ababa3751deb480ced431433519975478d38a2d6bee44852e",
+      "sha256": "fd63514f8678a3858b118072816091f7d7fd4604ab39a00ffbb6c759db810824",
+      "size": 20556
+    },
+    "NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2.fbx": {
+      "base": "reference/NA_OpenCanopyLamp/NA_OpenCanopyLamp_LOD2.fbx",
+      "base_sha256": "59819b6998a286a50fe088588b9501463c22ed6f3237a06d511525440a1e5343",
+      "patch": "0b150b621fc9c11dc94a8f37c99f01b827313be1d1f9b0fce13167504d790985",
+      "sha256": "a99721b74506fc0f02e54085aeee5cd44d13594cfbb006e2e2bd6ffcb6b814a0",
+      "size": 20556
+    },
+    "NA_OpenCanopyLamp/settings.json": {
+      "base": "reference/NA_OpenCanopyLamp/settings.json",
+      "base_sha256": "158f0a85f19145080c381e241aa17df73f347a2318e9d03280a2a07de39a83d8",
+      "patch": "2cb996aa6c635e0911b9b93eb4a4b2773bc14c93134418b2bb841445ae56e3e6",
+      "sha256": "d3c7535ad08da8f2779c29370277ac7e6850b580c3b9b1837c3991556952811c",
+      "size": 1498
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m.fbx": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m.fbx",
+      "base_sha256": "1caf46d30ce9b6b440f7443fd861ac0414c8994c4659ff6162cf16a3e5752e96",
+      "patch": "b7c394c2393833ef640ff68de20ae00f56db3eced04fe73c0f114133c8595cbe",
+      "sha256": "8b5bb059300a513418dc3dc9f4fddd558aeeab2aded62591d027856c0dd080eb",
+      "size": 32876
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_BaseColor.png": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_BaseColor.png",
+      "base_sha256": "0c52ae0f123c7e7c67597f3b0abad1444f8fd905eff80c670c6feaef4f855c7b",
+      "sha256": "0c52ae0f123c7e7c67597f3b0abad1444f8fd905eff80c670c6feaef4f855c7b",
+      "size": 19139
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_ControlMask.png": {
+      "patch": "dfe11b468f9abe488baaa7aac9f1097eea604ed21d8bf0bbcd60f29788316b3f",
+      "sha256": "b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95",
+      "size": 1097
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_Emissive.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png",
+      "base_sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "size": 1832
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD1.fbx": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD1.fbx",
+      "base_sha256": "5574adfc3e108f4b242c83b9fc552d1b9e6a6b72c41f52e86f0a728779489298",
+      "patch": "a8aeb26b4206a9781bf23d47a747bd1709fd5638b6ebff71e8f0dca389382e5c",
+      "sha256": "82743ef91fd5919dcd426d211ddc517621c7eae3445e6b7189bb101a344abe89",
+      "size": 29084
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2.fbx": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2.fbx",
+      "base_sha256": "7b1375e6e99963f6d79a4652014daeef523e7b094c42d15eae6642997ee4c443",
+      "patch": "fb640d9d5aaaaf14348657e64d2d91944b6e3ebc098b2c990a4b9a5184ea2c85",
+      "sha256": "8d174596d8390d5b1c86dc2c654e852880544c0e3dbbf8e2bd3edd2558edb3e9",
+      "size": 29084
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_BaseColor.png": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_BaseColor.png",
+      "base_sha256": "0c52ae0f123c7e7c67597f3b0abad1444f8fd905eff80c670c6feaef4f855c7b",
+      "sha256": "0c52ae0f123c7e7c67597f3b0abad1444f8fd905eff80c670c6feaef4f855c7b",
+      "size": 19139
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_Emissive.png": {
+      "base": "reference/NA_HighTruss_32m/NA_HighTruss_32m_Emissive.png",
+      "base_sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "sha256": "9baa9a47fe187085a0b115b50ab36af7adfdfd9450eaf9e3df8d4869b7fa7149",
+      "size": 1832
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_MaskMap.png": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_MaskMap.png",
+      "base_sha256": "5a5900e555aaf494ebaaa035daf682f911f573bca1ccd98b25ae0c0b3f91c6f7",
+      "sha256": "5a5900e555aaf494ebaaa035daf682f911f573bca1ccd98b25ae0c0b3f91c6f7",
+      "size": 1902
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_MaskMap.png": {
+      "base": "reference/NA_OpenCanopy_16m/NA_OpenCanopy_16m_LOD2_MaskMap.png",
+      "base_sha256": "5a5900e555aaf494ebaaa035daf682f911f573bca1ccd98b25ae0c0b3f91c6f7",
+      "sha256": "5a5900e555aaf494ebaaa035daf682f911f573bca1ccd98b25ae0c0b3f91c6f7",
+      "size": 1902
+    },
+    "NA_OpenCanopy_16m/NA_OpenCanopy_16m_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_OpenCanopy_16m/settings.json": {
+      "base": "reference/NA_OpenCanopy_16m/settings.json",
+      "base_sha256": "7102dd619c9fe8954b3e4621fe2cba70f2646d734222341e2fbb046cb623e4ff",
+      "patch": "83ed03c2c2e76a3a4e29ed8bc259152a41e1e112599b544968920c9e17e9cb35",
+      "sha256": "23ededed95e7d5c9bd96e8cead4fcc20db27bd188113fae86cb646bcc7291213",
+      "size": 801
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp.fbx": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp.fbx",
+      "base_sha256": "1cc3bd928f0500ecf473209389b881d1186a588f6cd5f0a34c863a36858336b8",
+      "patch": "2bb6bf1b3557bc21f8267051e4e06d4f7a44b658c9e4228dd8bb7d12e601e418",
+      "sha256": "4a3c0afa1456320fc88b77a6487ab2fe6805a05bdf4080061a030c6f560dbd69",
+      "size": 20252
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_BaseColor.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_BaseColor.png",
+      "base_sha256": "3400fc31fd930833af7fbe777cd4f20eea3935607635ba8dd460022ba735b416",
+      "sha256": "3400fc31fd930833af7fbe777cd4f20eea3935607635ba8dd460022ba735b416",
+      "size": 130536
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Emissive.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Emissive.png",
+      "base_sha256": "669e4547a4660a0b14741f1b485335aa616ca43a8d9ba2c147b9dc575793b0fb",
+      "sha256": "669e4547a4660a0b14741f1b485335aa616ca43a8d9ba2c147b9dc575793b0fb",
+      "size": 1838
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD1.fbx": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD1.fbx",
+      "base_sha256": "a36fcdfb53a83dbc37c98cb69677772bcf6610af60768e67b3f5709a70d3c5f8",
+      "patch": "37059ded1e9c257f252ad7204194c77aa5e0e609e9c081a3f2be404b16438309",
+      "sha256": "eb41341fe60965c161db7693dfb73ee9380d69d1d7572c604ae35265a9ab7503",
+      "size": 20284
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2.fbx": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2.fbx",
+      "base_sha256": "80c056f797a087e124d9fd17c35a34f040ff8c3de95fc2d6fe4b09fe614cfa99",
+      "patch": "553d647d18437be7e57bf7761f03e09a3c0fac3d11705ada38291cfb5009fdce",
+      "sha256": "e486e986342b0caa301efb31b8fe29840e6fc8d0db0dc69d3648293013c2e47b",
+      "size": 20284
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_BaseColor.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_BaseColor.png",
+      "base_sha256": "3400fc31fd930833af7fbe777cd4f20eea3935607635ba8dd460022ba735b416",
+      "sha256": "3400fc31fd930833af7fbe777cd4f20eea3935607635ba8dd460022ba735b416",
+      "size": 130536
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_Emissive.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Emissive.png",
+      "base_sha256": "669e4547a4660a0b14741f1b485335aa616ca43a8d9ba2c147b9dc575793b0fb",
+      "sha256": "669e4547a4660a0b14741f1b485335aa616ca43a8d9ba2c147b9dc575793b0fb",
+      "size": 1838
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_MaskMap.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_MaskMap.png",
+      "base_sha256": "1b73959b02e633b1ccd4f047549d2d8e17f3f04936245bc32375b6dda80c20da",
+      "sha256": "1b73959b02e633b1ccd4f047549d2d8e17f3f04936245bc32375b6dda80c20da",
+      "size": 1864
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_MaskMap.png": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_LOD2_MaskMap.png",
+      "base_sha256": "1b73959b02e633b1ccd4f047549d2d8e17f3f04936245bc32375b6dda80c20da",
+      "sha256": "1b73959b02e633b1ccd4f047549d2d8e17f3f04936245bc32375b6dda80c20da",
+      "size": 1864
+    },
+    "NA_ServiceLouverCeilingLamp/NA_ServiceLouverCeilingLamp_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "NA_ServiceLouverCeilingLamp/settings.json": {
+      "base": "reference/NA_ServiceLouverCeilingLamp/settings.json",
+      "base_sha256": "a14c84db53c84d4d5ab0f024a29c65299ce6781eb04b491f8ee66e63a2b9963e",
+      "sha256": "a14c84db53c84d4d5ab0f024a29c65299ce6781eb04b491f8ee66e63a2b9963e",
+      "size": 514
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m.fbx": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m.fbx",
+      "base_sha256": "0df8d1106f58202eaf1bd471cb3cacb45f5f92a0d55444d8dcb94ab9ce46abbd",
+      "patch": "246df21d4db8d6c1ef0b8f09f0c17a27afb45fe48a68265665e71b7983a72083",
+      "sha256": "b95ee8f4748334ba014049fee940188570c1230c77ae12cb258e045204cae054",
+      "size": 84300
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_BaseColor.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_BaseColor.png",
+      "base_sha256": "04f5645dce4588d870d711231e47b577b79bdb50d127931f0c168044af78d6d5",
+      "sha256": "04f5645dce4588d870d711231e47b577b79bdb50d127931f0c168044af78d6d5",
+      "size": 518501
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_ControlMask.png",
+      "base_sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "sha256": "1af492182b170f5e1b5931023b442c35cad9adcc865e018688369c41e6be4883",
+      "size": 5690
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_Emissive.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_Emissive.png",
+      "base_sha256": "bf04fe6801888ffd328d54f79656edaf6e6fdd098356e2a224dde2a0b13b1e44",
+      "sha256": "bf04fe6801888ffd328d54f79656edaf6e6fdd098356e2a224dde2a0b13b1e44",
+      "size": 5712
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD1.fbx": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD1.fbx",
+      "base_sha256": "24f71078eff7987190468434c745b3f38f9605e8a2fb4956a41a8432dd62ba2f",
+      "patch": "e05807414fa78e8a2a3a2d02b36a38bc03fe03a9fdcc80f59261f182f24adda3",
+      "sha256": "e1316d44b94134da1301c2a6cacde4eeef32f6125e1989ef873b1a20fe810df5",
+      "size": 66188
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2.fbx": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2.fbx",
+      "base_sha256": "cdbaeb7d6f3addd3ae819b51992aee6ba705cae4a8bca6cf7e893d27365c68a2",
+      "patch": "edc3030a86e1569dab7ff7e8d9627e8c8c2be20e9049a636182a90a4dc18bea1",
+      "sha256": "0f40d4305bdb3f16ed79a12e27cdce1bcec4a77283e79b4e316d134aa36f44e5",
+      "size": 47068
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_BaseColor.png": {
+      "patch": "f081b3f60843c8ee2defceae8809ab3c0e85cb3ec539483b1010ce74a0734252",
+      "sha256": "1eff3ce17b7352ecc8984afc79f0c5b58caef754a6950018bebd056d23903ee4",
+      "size": 90698
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_ControlMask.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "patch": "4b0bb24885184ed365753e4dcdbd76a8b18f0774ebe389b59d32d2eea2a95d6e",
+      "sha256": "9bd3328ec2134686ac7ed072c42335bafefe086b6c493edb27c6890fac1b0d2a",
+      "size": 2199
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_Emissive.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_Emissive.png",
+      "base_sha256": "efc701c33af451d5c6c347b2382c0901f7a7e136a64f34833deb92333a916426",
+      "patch": "c597bc89d416ba024c0fdb4b179013a040a4ed9997ba566f4ee53249c36cad8d",
+      "sha256": "d284b2ec8e17fef2f26fb1a781fe372932b7e3a3648a276ec3695bd00875cc66",
+      "size": 2250
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_MaskMap.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_MaskMap.png",
+      "base_sha256": "0897b351b0efc85a939327976a7d14aa5af8b6a1638071edb9e90cf06c9e0023",
+      "patch": "73e5a449d5efd59f4e9cb4def249e6839b1dcc89ee75422e66ccc13c98333f71",
+      "sha256": "ee264a24c9cef2049c689e08a977d1580a71c79d17db2ef2ec95d8282d11066f",
+      "size": 2432
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_LOD2_Normal.png": {
+      "patch": "651c83b41a3ea3e0d9444589daab1cd2bda4f12145183ed12eee1ab74e94335c",
+      "sha256": "febf0d2cc307fd34bef689808e41306417206375d1b531c32e0fbb461e561eb6",
+      "size": 48829
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_MaskMap.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_MaskMap.png",
+      "base_sha256": "98c8c05045569ef3779f0aa9329c9844af6f64404acb8a7631f656115cd96231",
+      "sha256": "98c8c05045569ef3779f0aa9329c9844af6f64404acb8a7631f656115cd96231",
+      "size": 5731
+    },
+    "NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_Normal.png": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/NA_SkybridgeFoldedRamp_14m_Normal.png",
+      "base_sha256": "a72d8a1ead3586e71b798fbbc8b63cd39096bdd8b805eeefce3f78f75c39d801",
+      "sha256": "a72d8a1ead3586e71b798fbbc8b63cd39096bdd8b805eeefce3f78f75c39d801",
+      "size": 260992
+    },
+    "NA_SkybridgeFoldedRamp_14m/settings.json": {
+      "base": "reference/NA_SkybridgeFoldedRamp_14m/settings.json",
+      "base_sha256": "bbf51bafe3b82a5675d61168d352f8138dafe4f17c1850699ed29990147ce47a",
+      "sha256": "bbf51bafe3b82a5675d61168d352f8138dafe4f17c1850699ed29990147ce47a",
+      "size": 504
+    },
+    "NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp.fbx": {
+      "base": "reference/NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp.fbx",
+      "base_sha256": "3973f95156a811f6e3768aac8e097785c054aea7d3628e8ab887cf2cbb8cf537",
+      "patch": "b4de411d264811f5bb230e9ee194dbaeb5922afac0935ff1634b3514480c28ed",
+      "sha256": "a768ec8a054591a575d116178c495ba599081c7938f156c6420a081052389b98",
+      "size": 20604
+    },
+    "NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp_LOD1.fbx": {
+      "base": "reference/NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp_LOD1.fbx",
+      "base_sha256": "e2019131bae48566732aba55bc586f03a0fcb7154cfe4289ebbdce230ad700cc",
+      "patch": "dae555afe2e968551a87a2824ef77fa85aaedf3f3fe798581c59ddf269ebccbd",
+      "sha256": "898dcc6841eb1936e1e178d627e12d701b852e582c81f0b40764cffcf471fa6c",
+      "size": 20636
+    },
+    "NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp_LOD2.fbx": {
+      "base": "reference/NA_SplitLevelRailMarkerLamp/NA_SplitLevelRailMarkerLamp_LOD2.fbx",
+      "base_sha256": "43108cdd9dec379c9839eecb1ca6aa11135faf8452b4488f0027b9d49344975d",
+      "patch": "cd337892a112de1735019cb303b934e3edde5484238e776cbf227a2156a7f162",
+      "sha256": "3e3eb23aa7874c9376c4eaa2a778b2417bd837b23695422d9b433381aa6f960d",
+      "size": 20636
+    },
+    "NA_SplitLevelRailMarkerLamp/settings.json": {
+      "base": "reference/NA_SplitLevelRailMarkerLamp/settings.json",
+      "base_sha256": "f96db986803629395cf1ecb76bc877b3235616fea697b4776d0758e8a39a7827",
+      "sha256": "f96db986803629395cf1ecb76bc877b3235616fea697b4776d0758e8a39a7827",
+      "size": 2073
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction.fbx": {
+      "base": "reference/Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction.fbx",
+      "base_sha256": "c9d52149885c00320a235f40d6341027898dcea96f69cbd2fb8484cc78778bf4",
+      "patch": "34720f4e87ba07fcca6c963c3a29bf326c9f82fcb5e3f97736210e487361a635",
+      "sha256": "729afb20ca0e30486278a6b8dff6ab422ab7072d0449d2d489e9b1e2037ceb1a",
+      "size": 53340
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD1.fbx": {
+      "base": "reference/Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD1.fbx",
+      "base_sha256": "facd567828b8ede73e029c8f5bbd392f860069357a1b7f3c70409a0bd3cc3fe0",
+      "patch": "857ef14e368d92b84ff5995523e92c187e4a17f3a3892c070d05b3c033abad1d",
+      "sha256": "bb9fc2b52490b44cd38aeaba5067eb119e3a45c64657b987e83c3ef53a0fd974",
+      "size": 37868
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD2.fbx": {
+      "base": "reference/Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/SkybridgeL12x10_CornerJunction_LOD2.fbx",
+      "base_sha256": "99ebdc7beeeb936309c97389688344b206ba6ff3a447005ca5a129d6be465db4",
+      "patch": "336bf6bdddee38cef8b23e8768beaae1609f2cada93410cb42a6ae4b6ef46e69",
+      "sha256": "64d16f4ce2fc1c0464ccbeab738dd178252e5809da41a5c6dd6fa21ab39fed43",
+      "size": 33500
+    },
+    "Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/settings.json": {
+      "base": "reference/Skybridge-L-Corner-Junction-offline-model-exact-source/model/fbx/settings.json",
+      "base_sha256": "d468af91efcaf79fc682ccaaac8c5c20b76ef309b30b2799de3fdbc8999a64e1",
+      "patch": "5492680b21dab3d1f81df2e378a58996b716caaab9c3ca3a09368a62e7114223",
+      "sha256": "ab4008b90bdbb1bf6c73d03188bcc5c90723b8177faf0289330700b936aeb9a0",
+      "size": 2573
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction.fbx": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction.fbx",
+      "base_sha256": "4e569267497d9b2ed673eb6463ab679789a771a91b68b7a70d7783cc9fad3f35",
+      "patch": "f93ef75bbd94c28ddce2ee1a3f8acc87b93a63731c9bbb4cd48e90199b7d0b85",
+      "sha256": "537c21544ecb54a11a267e09ebed731a249e0e824e34c1236425a89d9a1fba9d",
+      "size": 68892
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_BaseColor.png": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_BaseColor.png",
+      "base_sha256": "5ae0aea0c5607ffa6671f1fc32ac4d17efa015d4bf7457ba041c003da13bc5bf",
+      "patch": "7884cf5f83d6367500c6b0fbfbcf2db10479fd7858d38196732fc705674c3274",
+      "sha256": "d494be001a448d35c0d071ca72957870ea3b39458630bf0bdeeba2ca9e126b20",
+      "size": 56863
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_ControlMask.png": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_ControlMask.png",
+      "base_sha256": "68d99c89dd84d4bbd355cac3c6d287316eb921330a96b4e74cd33396fc4b6146",
+      "patch": "d9e55b454b5b29174985f3aea8080d47b2e39e531cf898290832eb590c49756b",
+      "sha256": "0cbb68db3df70ce1beda6dc356206f70e03d2c5e3d21a8e6e2e494cd25043731",
+      "size": 2190
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Emissive.png": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Emissive.png",
+      "base_sha256": "e9c4a470ad900801f7de4f9402eb27af8a1cc00eac80d618ef16bac39fb27d33",
+      "patch": "ec0a36cc008a56c1618f759e44e12e6105f45c5a0f2465b17dab7e27405dac98",
+      "sha256": "1707efe457307d0a5e2f5a1ec1cff55b2a44286f3c4d8dda32bf394be8963b8b",
+      "size": 843
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD1.fbx": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD1.fbx",
+      "base_sha256": "0bc11b07ccba05497fb02750a13c29ad721eb30d5de688451e53b37156aa78c4",
+      "patch": "4d0deff6bcaaf746b01d981f0a3a68e309a2c902d60e68b9c7033029ecacf667",
+      "sha256": "b760580348cd00a0632df478b0f32079b6478bc5d906ee4721698a6cb98a0cd0",
+      "size": 46524
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD2.fbx": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_LOD2.fbx",
+      "base_sha256": "3d4c299d28efc112d9703e075345ac2d37fc4f5135ad19b154c2f94b595daf1b",
+      "patch": "a6cd8ff3926e831eda061773d03b7f7f25095d56948e913946cf536555b5d8f5",
+      "sha256": "4de3e2e4a1ead882526624c83c8ccb41b34df624020f578ea131f886c2355ea1",
+      "size": 39868
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_MaskMap.png": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_MaskMap.png",
+      "base_sha256": "761facb091b58d02514cef0f21369028bdad3fbb383355c308516c16150640f3",
+      "patch": "678c2b44925002936ce9d3a95a51e437bf44956509ed9af386d5e9320be8b657",
+      "sha256": "6244412389380811f7f2f1b819f7ed53a4796aed37190d7e2a4a840fb434754c",
+      "size": 2260
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Normal.png": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/SkybridgeT24x10_CornerJunction_Normal.png",
+      "base_sha256": "89ff6b46cbbea6e0080a3265eadd0e7f64c91b3e4abab4dfa805a169089b445e",
+      "patch": "1214ab8771796ebeab3acc350e36944f7508af7688dba38505f65bfbea53d447",
+      "sha256": "b78d75beef14b28f8f2b4bdc067d85897efb5738e00761b7693d10821451ad7a",
+      "size": 2352
+    },
+    "Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/settings.json": {
+      "base": "reference/Skybridge-T-Corner-Junction-offline-model-exact-source/fbx/settings.json",
+      "base_sha256": "1cfdf5e819543c71cb4c3d77ea464eb87c52ce1d43dbc3858d81237ab30f5444",
+      "patch": "cc404e15b247d397c563deee7d684d273fcdbcd22f1fb1e606530367ef688b2d",
+      "sha256": "e4fdfed7efdb29952dc921e1abc31ea2f158f182aa6efcefc31605fe2864fe04",
+      "size": 1061
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver.fbx": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver.fbx",
+      "base_sha256": "354f159326f7ac37da3a4629c3f909d814e5418396d3e3a06770eef1cdd101ce",
+      "patch": "c39e133828069424719d63764c242d1f0506ead2469a916850012e8ac3875510",
+      "sha256": "42d57aabc011764c1a5c1bcfb34d5fab5dfcc8d68375805835d5a76e2d8ab9d0",
+      "size": 47900
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_BaseColor.png": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_BaseColor.png",
+      "base_sha256": "469658640d67a7f2e33874f3d4f6d899b77a69ca1a93b1b30dc303cc4ceb30d7",
+      "sha256": "469658640d67a7f2e33874f3d4f6d899b77a69ca1a93b1b30dc303cc4ceb30d7",
+      "size": 126894
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD1.fbx": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD1.fbx",
+      "base_sha256": "4ef772bb5efc4de17947ce063be31aea1681591cbbdba79640f26a26d673dfdc",
+      "patch": "e41d61ae4fd047035789d0b3a59b7fc57afb7b661ce5a81529caf7e5f5345e7e",
+      "sha256": "743ce68231901b99a799ac3e28d62dfc97db32f187ad77e3ddfca00326bcf06f",
+      "size": 43932
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2.fbx",
+      "base_sha256": "7ce098516b93d3cf9c11ad4451a9b17e9deb9a87f0acfbb6c28f0a1e1c10db32",
+      "patch": "af26726aee202b3397e9bb41666f6027c5589ea551bf0197974525136684e8ac",
+      "sha256": "a2eeb603f07e4cf77dbef5b6cfc018c11f733418fdfd987f51cf337a0143e3f9",
+      "size": 35708
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_BaseColor.png": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_BaseColor.png",
+      "base_sha256": "469658640d67a7f2e33874f3d4f6d899b77a69ca1a93b1b30dc303cc4ceb30d7",
+      "sha256": "469658640d67a7f2e33874f3d4f6d899b77a69ca1a93b1b30dc303cc4ceb30d7",
+      "size": 126894
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_MaskMap.png": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_MaskMap.png",
+      "base_sha256": "357a6fd3d57ff4cc74386a13c752024ae214bd3b2ae96cecb03074b0244ff571",
+      "sha256": "357a6fd3d57ff4cc74386a13c752024ae214bd3b2ae96cecb03074b0244ff571",
+      "size": 1841
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_MaskMap.png": {
+      "base": "reference/Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_LOD2_MaskMap.png",
+      "base_sha256": "357a6fd3d57ff4cc74386a13c752024ae214bd3b2ae96cecb03074b0244ff571",
+      "sha256": "357a6fd3d57ff4cc74386a13c752024ae214bd3b2ae96cecb03074b0244ff571",
+      "size": 1841
+    },
+    "Skybridge20m_ServiceLouver/Skybridge20m_ServiceLouver_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "Skybridge20m_ServiceLouver/settings.json": {
+      "base": "reference/Skybridge20m_ServiceLouver/settings.json",
+      "base_sha256": "b0f9b2953a57f4e5e117012f1215070a7e233e1bcf374c8e8539304adb050fc8",
+      "sha256": "b0f9b2953a57f4e5e117012f1215070a7e233e1bcf374c8e8539304adb050fc8",
+      "size": 504
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m.fbx": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m.fbx",
+      "base_sha256": "fac97a4076eedb3d6bca1446a76e5eb02bbb363208b5f8ea4f39c3a2c33a5738",
+      "patch": "9af2449737cfdc2fe6041bee0b0e1fecca9a08124a64cc23c447a56c8cd3a36f",
+      "sha256": "1f656b447c55c142e87040707f323180fe0bbe714d68c6563daab38027cf71f2",
+      "size": 25644
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_BaseColor.png": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_BaseColor.png",
+      "base_sha256": "1544b55fe6456431c87c6584c114ac6fec1eac757eb885090e46980e17ef6aa3",
+      "sha256": "1544b55fe6456431c87c6584c114ac6fec1eac757eb885090e46980e17ef6aa3",
+      "size": 116666
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_ControlMask.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_Emissive.png": {
+      "base": "reference/GardenLink-vegetation-split/NA_GardenLink_24m/NA_GardenLink_24m_LOD2_ControlMask.png",
+      "base_sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "sha256": "2602bfe73a44abb0c00118802cf1394fdd9b913312348abe33bed4750d1dac0e",
+      "size": 1811
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_LOD1.fbx": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_LOD1.fbx",
+      "base_sha256": "668a0459ab69c6a9a4a3373dc41f03e6caeefc1d6ac09b5ae040a0e9229881fa",
+      "patch": "1e160a5c18cb6d0b6c9569a9d808ef4aa2a4704252ddb5f31b726b29f8f4077b",
+      "sha256": "6c2d9527391caa4f4fe5f42d65210d8bdb81a9482e59abf09745a73b02d67c23",
+      "size": 23868
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_LOD2.fbx": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_LOD2.fbx",
+      "base_sha256": "0320398ddc1c603034dab3f82df7b8aa6000b0f895248fd7473b695fcc35e7d0",
+      "patch": "cef1119955e63b7823d847a3eab6aa1e817f83b4ff02998667dc8b4abf86f43d",
+      "sha256": "8df63a4e3dc377309350089adb5d4ce245db24ac8375fbe72cdbb711416a6c04",
+      "size": 27052
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_MaskMap.png": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_MaskMap.png",
+      "base_sha256": "d2c9895d858bc45521aed9fcda9822b7dd75be2c4ac3ddd9707a414cd2984933",
+      "sha256": "d2c9895d858bc45521aed9fcda9822b7dd75be2c4ac3ddd9707a414cd2984933",
+      "size": 1829
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/NA_SplitLevel_24m_Normal.png": {
+      "base": "reference/GlassGallery-native-Gls-exact-source/NA_GlassGallery_24m_LOD2_Normal.png",
+      "base_sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "sha256": "71d432413a10aab25e5dee0aa377a1ca29dddef8eb2e30584135268d218c9d96",
+      "size": 1489
+    },
+    "SplitLevel24m-restored-rails-model-only-exact-source/asset/settings.json": {
+      "base": "reference/SplitLevel24m-restored-rails-model-only-exact-source/asset/settings.json",
+      "base_sha256": "f5e296b54334d544252999f3d9ad538021711527a3740a65bf0f95779bb92fc6",
+      "patch": "9c1211143b54e46b5a2b9c0c18909c91947dd49ea8e85797206426fba6570507",
+      "sha256": "a1e6551c8f803ea20fb6c9b9d4aab3b0db52a8587a691346cda282e72a0f35a5",
+      "size": 801
+    }
+  },
+  "format": "cs2-model-checkpoint-1",
+  "parts": {
+    "changes.zip.part001": "80f41315cafb00e168692a15d2bf1ca0d8358d32f2e7320bb1cec69482452ba2"
+  },
+  "project": "Skybridge",
+  "release": "not approved",
+  "revision": "4d01d55c73a08126ef584010d74372e1d6a5a926",
+  "source_complete": true,
+  "withheld": {}
+}

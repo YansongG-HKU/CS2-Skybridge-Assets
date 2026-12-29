@@ -1,0 +1,56 @@
+{
+  "assemblies": {
+    "body_families": 11,
+    "index_rows": 33,
+    "ledger_sha256": "92da444e74c7e08d265572fe9be6f0e87139d52b6a6d8c200b8175fc3ba02a99",
+    "main_prop_instances": 88,
+    "max_pose_drift_m": 4.76837158203125e-07,
+    "placement_sha256": "6be45759824f219e592b130a110618d834d195d0a488e32ee0a4fc097c90111c",
+    "source": {
+      "ledger_sha256": "6e5d40a8fbb73fc6ec51ff600825a1c0457e6a7ee37f5296fc12a10f3ef31afe",
+      "placement_sha256": "fa9661d6d4ca444e8a501b89011da8c0dac21084092cdfb945b70952482693c9",
+      "triangles_including_instances": [
+        20360,
+        12848,
+        9400
+      ]
+    },
+    "triangles_including_instances": [
+      20455,
+      12913,
+      9463
+    ],
+    "unique_fbx": 84
+  },
+  "bodies": 81,
+  "body_edits": 12,
+  "checked_fbx": 84,
+  "conflict_pixels_after": 0,
+  "conflict_pixels_before": 24336,
+  "counts": {
+    "bridge": 11,
+    "prop": 16
+  },
+  "editor": "untested",
+  "extra_camera_conflict_pixels": 0,
+  "families": 27,
+  "files": {
+    ".fbx": 84,
+    ".json": 27,
+    ".png": 98
+  },
+  "front_support_3m": 0,
+  "index_sha256": "d7c965611264207c2321f5e30735e3561ea5385920ba493f683298dc72612d55",
+  "inspection": {
+    "checked": 16,
+    "inspect": 11
+  },
+  "plan": "e006a9848e5f7d46ffc9e2c95145486ae5f9759684c97c29216fc398c3c6b174",
+  "project": "Skybridge",
+  "release": "not approved",
+  "revision": "4d01d55c73a08126ef584010d74372e1d6a5a926",
+  "sheet_tiers": 3,
+  "window_probes": 0,
+  "window_tiers": 0,
+  "withheld": []
+}
