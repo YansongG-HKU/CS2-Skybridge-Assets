@@ -18,20 +18,24 @@ Blender 逐一回读了 84 个 FBX。11 组带有进一步观察项。**全套�
 
 ## 表面与遮挡
 
-主体以调整表面前的版本作对照。在 25 个 512 像素视角和 32 个 640 像素视角中检查同向、局部距离不超过 0.02 毫米的重叠三角面。桥体另看下方。检查接近可见表层的采样点，标出基础色通道差至少 12 或法线差超过 5° 的冲突。按视角和三角面对累计，不能当成独立屏幕像素数。
+主体以调整表面前的版本作对照。在 25 个 512 像素视角和 32 个 640 像素视角中检查同向、局部距离不超过 0.02 毫米的重叠三角面。桥体另看下方。检查接近可见表层的采样点，标出基础色通道差至少 12 或法线差超过 5° 的冲突。同一视角中相同像素只计一次，再按视角和主体累计。
 
 - 共检查 81 个主体层级，修订 12 个。上述冲突采样数由 24,336 降至 0。
 - 修订处另用 96 个视角复测，桥体用 144 个。加测冲突 0 次。修订前后轮廓一致，深度变化超过 1 毫米的采样为零。部分加测视角用于修订取舍。
 - 窗后正向支撑在 3 米内命中 0 / 0 个探针。没有窗面时两项均为零。遮挡、背面命中、透明过滤、地基和光照仍需实机复查。
 
+## 逐档安放与修订记录
+
+第二版按安放清单的 `Main`、`_LOD1`、`_LOD2` 键读取各档道具坐标。原预览曾在远景沿用近景的值。两者最大差约 0.00048 毫米。重新计算后，错层桥 6 盏灯的抽样间隙各变化 0.001 毫米。抽样值用于比较档位，不能用来证明完整表面接触。209 个模型文件和 66 张固定投影的校验值均不变。
+
 ## 下载与重建
 
-仓库保存了[增量索引](https://github.com/YansongG-HKU/CS2-Skybridge-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/CS2-Skybridge-Assets/releases) 查看未发布的草稿文件 `CS2-Skybridge-20261226.zip`。草稿只供有相应仓库权限的协作者使用。
+仓库保存了[增量索引](https://github.com/YansongG-HKU/CS2-Skybridge-Assets/blob/model-qa/20261226-strict/quality/20261226/payload/index.json)和 `changes.zip.partNNN` 分片。分片需要匹配的输入，不能直接导入。维护者可在 [GitHub Releases](https://github.com/YansongG-HKU/CS2-Skybridge-Assets/releases) 查看未发布的草稿文件 `CS2-Skybridge-20261226-r2.zip`。草稿只供有相应仓库权限的协作者使用。
 
 从[共用工具](https://github.com/YansongG-HKU/Columbia-CS2-Assets-Next/tree/model-qa/20261226-strict/tools/cs2_models)取同一分支的脚本，以下命令在该工具目录执行。`QUALITY` 表示此仓库的 `quality/20261226` 的实际路径。校验下载包需要 Python 3.11 或更新版本。独立地从 Git 获取索引，勿以包内索引自证。
 
 ```sh
-python delivery.py QUALITY CS2-Skybridge-20261226.zip
+python delivery.py QUALITY CS2-Skybridge-20261226-r2.zip
 python replay.py verify QUALITY/payload Ready/Skybridge
 ```
 
