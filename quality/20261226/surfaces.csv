@@ -1,0 +1,4 @@
+﻿project,asset,tier,shader,uv_area,max_stretch,blender_stretch,blender_uv_fp32_identical,floor_probes,floor_hits,min_clearance_m,max_clearance_m,surface_m2,projected_gap_m2,beyond_01mm_m2,overhead_hits,coplanar_pairs,coplanar_pair_area_m2
+Skybridge,NA_GlassGallery_24m,Main,Gls,0.5952699613,1.0000053,1.0000053390701888,True,,,,,,,,,0,0.0
+Skybridge,NA_GlassGallery_24m,LOD1,Gls,0.5952699613,1.0000053,1.0000053390701888,True,,,,,,,,,0,0.0
+Skybridge,NA_GlassGallery_24m,LOD2,Gls,0.5952699613,1.0000053,1.0000053390701888,True,,,,,,,,,0,0.0
